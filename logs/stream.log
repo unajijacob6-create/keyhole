@@ -22,3 +22,5 @@
 [watch] mainnet at block 226,631,559 (head 226,632,053, lag 494); scanned 4420, skipped 8700 blocks; 2 event(s); neardata 6408 req, 1966 rate-limited
 [watch] mainnet at block 226,631,833 (head 226,632,053, lag 220); scanned 4694, skipped 8700 blocks; 2 event(s); neardata 6808 req, 2093 rate-limited
 [watch] mainnet: 5325 blocks behind; skipping to head 226,637,379 (blocks 226632054–226637378 not scanned)
+[watch] block 226,637,415  005b1bbefdf059b420e9e748d1e8f6001ea53bde.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,637,439 (head 226,637,485, lag 46); scanned 4975, skipped 14025 blocks; 3 event(s); neardata 7212 req, 2212 rate-limited
