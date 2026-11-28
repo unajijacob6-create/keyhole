@@ -38,3 +38,4 @@
 [watch] block 226,638,762  beb98033e8b94a7a674c50a1407458bb2e9487ed.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
 [watch] block 226,638,770  89dc528f21af98040b168d5ab65e303ee87ce33e.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
 [watch] block 226,638,779  b3e981e718979118e5020295b94c75f37755c235.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,638,816 (head 226,639,177, lag 361); scanned 6352, skipped 14025 blocks; 13 event(s); neardata 9222 req, 2844 rate-limited
