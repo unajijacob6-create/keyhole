@@ -44,3 +44,5 @@
 [watch] mainnet at block 226,644,607 (head 226,644,851, lag 244); scanned 6901, skipped 19267 blocks; 13 event(s); neardata 10029 req, 3096 rate-limited
 [watch] block 226,644,853  flu.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 226,644,901 (head 226,646,017, lag 1116); scanned 7195, skipped 19267 blocks; 14 event(s); neardata 10430 req, 3202 rate-limited
+[watch] mainnet at block 226,645,173 (head 226,646,017, lag 844); scanned 7467, skipped 19267 blocks; 14 event(s); neardata 10833 req, 3333 rate-limited
+[watch] block 226,645,321  flu-2.nearlytrade.near  UseGlobalContract (contract-receipt)
