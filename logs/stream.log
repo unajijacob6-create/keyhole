@@ -46,3 +46,7 @@
 [watch] mainnet at block 226,644,901 (head 226,646,017, lag 1116); scanned 7195, skipped 19267 blocks; 14 event(s); neardata 10430 req, 3202 rate-limited
 [watch] mainnet at block 226,645,173 (head 226,646,017, lag 844); scanned 7467, skipped 19267 blocks; 14 event(s); neardata 10833 req, 3333 rate-limited
 [watch] block 226,645,321  flu-2.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,645,460 (head 226,646,017, lag 557); scanned 7754, skipped 19267 blocks; 15 event(s); neardata 11236 req, 3449 rate-limited
+[watch] block 226,645,654  c78515e4530d.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet stopped after 17400s; 16 event(s) reported
+stream watcher exited with code 0 after 17456s
