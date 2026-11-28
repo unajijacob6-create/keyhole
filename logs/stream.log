@@ -28,3 +28,13 @@
 [watch] mainnet at block 226,637,973 (head 226,639,177, lag 1204); scanned 5509, skipped 14025 blocks; 3 event(s); neardata 8001 req, 2466 rate-limited
 [watch] block 226,638,179  1bc9ee3c59dd94433a8f320680a2fab109f30f30.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 226,638,261 (head 226,639,177, lag 916); scanned 5797, skipped 14025 blocks; 4 event(s); neardata 8411 req, 2588 rate-limited
+[watch] mainnet at block 226,638,532 (head 226,639,177, lag 645); scanned 6068, skipped 14025 blocks; 4 event(s); neardata 8815 req, 2720 rate-limited
+[watch] block 226,638,713  d9b7a9b61670e02aa5b29b021f8ca5d836b4c32a.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,721  d8eb44f8ee6741440968ff6013527fa98900ec7e.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,729  7cfe36655f1286f7c65cafee3d5971a44c732de3.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,738  864cbb2cc70460955a26e5fba2aa1b94f534a70f.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,746  871c63f231e9daafc8f3e92b9ced90b46328c506.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,754  d80b43acd690e66191dce5c3a5d17db640bede86.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,762  beb98033e8b94a7a674c50a1407458bb2e9487ed.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,770  89dc528f21af98040b168d5ab65e303ee87ce33e.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
+[watch] block 226,638,779  b3e981e718979118e5020295b94c75f37755c235.dep.alcorexchange.near  UseGlobalContract (contract-receipt)
