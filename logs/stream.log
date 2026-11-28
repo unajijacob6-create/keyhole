@@ -1,3 +1,5 @@
 [watch] mainnet from block 226,649,324; watching (none); network-wide deploy feed on
 [watch] mainnet at block 226,649,605 (head 226,649,618, lag 13); scanned 281, skipped 0 blocks; 0 event(s); neardata 411 req, 121 rate-limited
 [watch] mainnet at block 226,649,870 (head 226,650,466, lag 596); scanned 546, skipped 0 blocks; 0 event(s); neardata 804 req, 248 rate-limited
+[watch] mainnet at block 226,650,146 (head 226,650,466, lag 320); scanned 822, skipped 0 blocks; 0 event(s); neardata 1205 req, 372 rate-limited
+[watch] block 226,650,338  nai.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
