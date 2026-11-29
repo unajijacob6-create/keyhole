@@ -24,3 +24,5 @@
 [watch] mainnet at block 226,823,433 (head 226,824,681, lag 1248); scanned 5543, skipped 14319 blocks; 0 event(s); neardata 8017 req, 2447 rate-limited
 [watch] mainnet at block 226,823,705 (head 226,824,681, lag 976); scanned 5815, skipped 14319 blocks; 0 event(s); neardata 8418 req, 2576 rate-limited
 [watch] mainnet at block 226,823,994 (head 226,824,681, lag 687); scanned 6104, skipped 14319 blocks; 0 event(s); neardata 8830 req, 2699 rate-limited
+[watch] mainnet at block 226,824,266 (head 226,824,681, lag 415); scanned 6376, skipped 14319 blocks; 0 event(s); neardata 9232 req, 2830 rate-limited
+[watch] block 226,824,485  nearbetter.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
