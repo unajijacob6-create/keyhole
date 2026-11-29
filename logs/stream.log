@@ -15,3 +15,5 @@
 [watch] mainnet at block 226,776,108 (head 226,776,706, lag 598); scanned 3344, skipped 0 blocks; 2 event(s); neardata 4835 req, 1479 rate-limited
 [watch] block 226,776,137  policy.nishanthb.near  DeployContract (transaction)  new code J34Q5D…
 [watch] mainnet at block 226,776,384 (head 226,776,706, lag 322); scanned 3620, skipped 0 blocks; 3 event(s); neardata 5230 req, 1599 rate-limited
+[watch] mainnet at block 226,776,670 (head 226,776,706, lag 36); scanned 3906, skipped 0 blocks; 3 event(s); neardata 5644 req, 1726 rate-limited
+[watch] mainnet: 11078 blocks behind; skipping to head 226,787,785 (blocks 226776707–226787784 not scanned)
