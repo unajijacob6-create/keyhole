@@ -32,3 +32,7 @@
 [watch] mainnet: 3245 blocks behind; skipping to head 226,769,458 (blocks 226766213–226769457 not scanned)
 [watch] mainnet at block 226,769,530 (head 226,769,533, lag 3); scanned 7609, skipped 19961 blocks; 0 event(s); neardata 10762 req, 3116 rate-limited
 [watch] mainnet at block 226,769,990 (head 226,770,031, lag 41); scanned 8069, skipped 19961 blocks; 0 event(s); neardata 11337 req, 3229 rate-limited
+[watch] mainnet at block 226,770,254 (head 226,770,908, lag 654); scanned 8333, skipped 19961 blocks; 0 event(s); neardata 11731 req, 3359 rate-limited
+[watch] block 226,770,520  touro.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet stopped after 17400s; 1 event(s) reported
+stream watcher exited with code 0 after 17442s
