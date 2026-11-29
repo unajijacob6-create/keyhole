@@ -7,3 +7,4 @@
 [watch] block 226,774,353  647g4.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 226,774,400  647g4.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 226,774,425 (head 226,776,706, lag 2281); scanned 1661, skipped 0 blocks; 2 event(s); neardata 2403 req, 730 rate-limited
+[watch] mainnet at block 226,774,711 (head 226,776,706, lag 1995); scanned 1947, skipped 0 blocks; 2 event(s); neardata 2812 req, 853 rate-limited
