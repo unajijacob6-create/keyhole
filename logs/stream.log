@@ -9,3 +9,4 @@
 [watch] mainnet at block 226,958,753 (head 226,959,568, lag 815); scanned 2059, skipped 0 blocks; 1 event(s); neardata 2942 req, 871 rate-limited
 [watch] block 226,958,756  5jxsr.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 226,958,806  5jxsr.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,959,124 (head 226,959,568, lag 444); scanned 2430, skipped 0 blocks; 3 event(s); neardata 3429 req, 987 rate-limited
