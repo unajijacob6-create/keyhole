@@ -32,3 +32,8 @@
 [watch] block 226,829,968  31863c169e8d.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] block 226,830,117  73c781a5097e.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] block 226,830,169  4a79d9042f09.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,830,193 (head 226,830,256, lag 63); scanned 7196, skipped 19426 blocks; 4 event(s); neardata 10426 req, 3199 rate-limited
+[watch] block 226,830,282  de8cafe68d66.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] block 226,830,291  28156e04e755.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] block 226,830,298  923115715894.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] block 226,830,304  16975f14ba98.user0.tmplr.near  UseGlobalContract (contract-receipt)
