@@ -5,3 +5,4 @@
 [watch] block 226,957,733  enough.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 226,957,913 (head 226,959,568, lag 1655); scanned 1219, skipped 0 blocks; 1 event(s); neardata 1722 req, 491 rate-limited
 [watch] mainnet at block 226,958,187 (head 226,959,568, lag 1381); scanned 1493, skipped 0 blocks; 1 event(s); neardata 2120 req, 616 rate-limited
+[watch] mainnet at block 226,958,470 (head 226,959,568, lag 1098); scanned 1776, skipped 0 blocks; 1 event(s); neardata 2533 req, 746 rate-limited
