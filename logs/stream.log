@@ -32,3 +32,6 @@
 [watch] mainnet at block 226,921,488 (head 226,921,594, lag 106); scanned 6916, skipped 18545 blocks; 2 event(s); neardata 10075 req, 3126 rate-limited
 [watch] mainnet at block 226,921,755 (head 226,922,657, lag 902); scanned 7183, skipped 18545 blocks; 2 event(s); neardata 10473 req, 3256 rate-limited
 [watch] mainnet at block 226,922,038 (head 226,922,657, lag 619); scanned 7466, skipped 18545 blocks; 2 event(s); neardata 10881 req, 3381 rate-limited
+[watch] mainnet at block 226,922,319 (head 226,922,657, lag 338); scanned 7747, skipped 18545 blocks; 2 event(s); neardata 11289 req, 3508 rate-limited
+[watch] mainnet stopped after 17410s; 2 event(s) reported
+stream watcher exited with code 0 after 17457s
