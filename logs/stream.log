@@ -20,3 +20,5 @@
 [watch] mainnet at block 226,910,458 (head 226,910,992, lag 534); scanned 4425, skipped 10006 blocks; 1 event(s); neardata 6452 req, 2004 rate-limited
 [watch] mainnet at block 226,910,745 (head 226,910,992, lag 247); scanned 4712, skipped 10006 blocks; 1 event(s); neardata 6861 req, 2126 rate-limited
 [watch] mainnet: 3774 blocks behind; skipping to head 226,914,767 (blocks 226910993–226914766 not scanned)
+[watch] mainnet at block 226,914,789 (head 226,914,788, lag -1); scanned 4982, skipped 13780 blocks; 1 event(s); neardata 7257 req, 2250 rate-limited
+[watch] block 226,915,022  zrmp3.sputnik-dao.near  UseGlobalContract (contract-receipt)
