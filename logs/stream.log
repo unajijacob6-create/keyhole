@@ -4,3 +4,5 @@
 [watch] block 226,927,007  sabircoin.near  DeployContract (transaction)  new code 9gc1r4…
 [watch] mainnet at block 226,927,099 (head 226,927,852, lag 753); scanned 756, skipped 0 blocks; 1 event(s); neardata 984 req, 217 rate-limited
 [watch] mainnet at block 226,927,373 (head 226,927,852, lag 479); scanned 1030, skipped 0 blocks; 1 event(s); neardata 1387 req, 346 rate-limited
+[watch] mainnet at block 226,927,660 (head 226,927,852, lag 192); scanned 1317, skipped 0 blocks; 1 event(s); neardata 1793 req, 465 rate-limited
+[watch] mainnet: 3489 blocks behind; skipping to head 226,931,342 (blocks 226927853–226931341 not scanned)
