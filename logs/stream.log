@@ -22,3 +22,5 @@
 [watch] mainnet: 5411 blocks behind; skipping to head 226,852,770 (blocks 226847359–226852769 not scanned)
 [watch] mainnet at block 226,853,014 (head 226,853,241, lag 227); scanned 4960, skipped 13490 blocks; 0 event(s); neardata 7240 req, 2254 rate-limited
 [watch] mainnet at block 226,853,299 (head 226,854,615, lag 1316); scanned 5245, skipped 13490 blocks; 0 event(s); neardata 7654 req, 2381 rate-limited
+[watch] mainnet at block 226,853,571 (head 226,854,615, lag 1044); scanned 5517, skipped 13490 blocks; 0 event(s); neardata 8058 req, 2513 rate-limited
+[watch] block 226,853,743  vetoken000002.venear.rhealab.near  UseGlobalContract (contract-receipt)
