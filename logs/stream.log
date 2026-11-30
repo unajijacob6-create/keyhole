@@ -24,3 +24,5 @@
 [watch] mainnet at block 226,853,299 (head 226,854,615, lag 1316); scanned 5245, skipped 13490 blocks; 0 event(s); neardata 7654 req, 2381 rate-limited
 [watch] mainnet at block 226,853,571 (head 226,854,615, lag 1044); scanned 5517, skipped 13490 blocks; 0 event(s); neardata 8058 req, 2513 rate-limited
 [watch] block 226,853,743  vetoken000002.venear.rhealab.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,853,856 (head 226,854,615, lag 759); scanned 5802, skipped 13490 blocks; 1 event(s); neardata 8469 req, 2640 rate-limited
+[watch] block 226,853,864  cd331043f63b6e150b5509c3cdfffef7cda1da68.venear.dao  DeployContract (contract-receipt)  new code EV4eXN…
