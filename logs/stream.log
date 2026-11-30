@@ -8,3 +8,5 @@
 [watch] mainnet: 5081 blocks behind; skipping to head 226,902,875 (blocks 226897794–226902874 not scanned)
 [watch] mainnet at block 226,903,046 (head 226,903,334, lag 288); scanned 1938, skipped 5081 blocks; 0 event(s); neardata 2821 req, 867 rate-limited
 [watch] mainnet at block 226,903,327 (head 226,903,334, lag 7); scanned 2219, skipped 5081 blocks; 0 event(s); neardata 3225 req, 990 rate-limited
+[watch] block 226,903,590  intents-router.hydration-whm.near  DeployContract (contract-receipt)  new code HwbjnZ…
+[watch] mainnet at block 226,903,597 (head 226,904,660, lag 1063); scanned 2489, skipped 5081 blocks; 1 event(s); neardata 3626 req, 1120 rate-limited
