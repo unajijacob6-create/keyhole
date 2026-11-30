@@ -37,3 +37,4 @@
 [watch] block 226,830,291  28156e04e755.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] block 226,830,298  923115715894.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] block 226,830,304  16975f14ba98.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 226,830,482 (head 226,831,670, lag 1188); scanned 7485, skipped 19426 blocks; 8 event(s); neardata 10843 req, 3326 rate-limited
