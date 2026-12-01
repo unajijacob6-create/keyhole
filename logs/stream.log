@@ -8,3 +8,6 @@
 [watch] mainnet at block 227,051,536 (head 227,052,180, lag 644); scanned 1656, skipped 0 blocks; 0 event(s); neardata 2411 req, 744 rate-limited
 [watch] mainnet at block 227,051,812 (head 227,052,180, lag 368); scanned 1932, skipped 0 blocks; 0 event(s); neardata 2814 req, 872 rate-limited
 [watch] block 227,051,852  satman.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,052,096 (head 227,052,180, lag 84); scanned 2216, skipped 0 blocks; 1 event(s); neardata 3221 req, 995 rate-limited
+[watch] mainnet: 6575 blocks behind; skipping to head 227,058,756 (blocks 227052181–227058755 not scanned)
+[watch] block 227,058,829  longcat.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
