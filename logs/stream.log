@@ -24,3 +24,5 @@
 [watch] block 227,037,387  wrhea.wtoken.stg.ref-dev-team.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,037,418 (head 227,038,235, lag 817); scanned 5283, skipped 13322 blocks; 3 event(s); neardata 7647 req, 2342 rate-limited
 [watch] mainnet at block 227,037,706 (head 227,038,235, lag 529); scanned 5571, skipped 13322 blocks; 3 event(s); neardata 8060 req, 2468 rate-limited
+[watch] mainnet at block 227,037,977 (head 227,038,235, lag 258); scanned 5842, skipped 13322 blocks; 3 event(s); neardata 8463 req, 2599 rate-limited
+[watch] mainnet: 4136 blocks behind; skipping to head 227,042,372 (blocks 227038236–227042371 not scanned)
