@@ -33,3 +33,6 @@
 [watch] mainnet at block 226,983,326 (head 226,984,255, lag 929); scanned 7720, skipped 18912 blocks; 3 event(s); neardata 10955 req, 3204 rate-limited
 [watch] block 226,983,426  nfw.sickyam7186.near  DeployContract (transaction)  new code 93dF7i…
 [watch] mainnet at block 226,983,619 (head 226,984,255, lag 636); scanned 8013, skipped 18912 blocks; 4 event(s); neardata 11363 req, 3319 rate-limited
+[watch] mainnet at block 226,983,891 (head 226,984,255, lag 364); scanned 8285, skipped 18912 blocks; 4 event(s); neardata 11761 req, 3446 rate-limited
+[watch] mainnet stopped after 17404s; 4 event(s) reported
+stream watcher exited with code 0 after 17447s
