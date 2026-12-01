@@ -6,3 +6,6 @@
 [watch] mainnet at block 227,115,318 (head 227,115,321, lag 3); scanned 1109, skipped 3084 blocks; 0 event(s); neardata 1611 req, 491 rate-limited
 [watch] mainnet at block 227,115,594 (head 227,115,750, lag 156); scanned 1385, skipped 3084 blocks; 0 event(s); neardata 2014 req, 616 rate-limited
 [watch] mainnet at block 227,115,874 (head 227,117,037, lag 1163); scanned 1665, skipped 3084 blocks; 0 event(s); neardata 2422 req, 743 rate-limited
+[watch] mainnet at block 227,116,160 (head 227,117,037, lag 877); scanned 1951, skipped 3084 blocks; 0 event(s); neardata 2835 req, 870 rate-limited
+[watch] block 227,116,371  john31337.near  DeployContract (transaction)  new code GKot5h…
+[watch] block 227,116,375  vow_token.near  DeployContract (transaction)  new code GKot5h…
