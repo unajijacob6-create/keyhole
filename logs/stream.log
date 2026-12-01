@@ -30,3 +30,6 @@
 [watch] mainnet: 4086 blocks behind; skipping to head 227,101,610 (blocks 227097524–227101609 not scanned)
 [watch] mainnet at block 227,101,622 (head 227,101,635, lag 13); scanned 5750, skipped 15523 blocks; 2 event(s); neardata 8169 req, 2388 rate-limited
 [watch] mainnet at block 227,101,901 (head 227,101,901, lag 0); scanned 6029, skipped 15523 blocks; 2 event(s); neardata 8575 req, 2514 rate-limited
+[watch] mainnet block 227102351: HTTP 429; retry in 4s
+[watch] mainnet at block 227,102,351 (head 227,102,722, lag 371); scanned 6479, skipped 15523 blocks; 2 event(s); neardata 9128 req, 2614 rate-limited
+[watch] mainnet: head refresh failed (HTTP 429); keeping 227102722
