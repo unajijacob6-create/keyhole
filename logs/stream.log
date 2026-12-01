@@ -23,3 +23,7 @@
 [watch] mainnet at block 227,096,250 (head 227,096,294, lag 44); scanned 4464, skipped 11437 blocks; 2 event(s); neardata 6423 req, 1932 rate-limited
 [watch] mainnet at block 227,096,527 (head 227,097,523, lag 996); scanned 4741, skipped 11437 blocks; 2 event(s); neardata 6814 req, 2046 rate-limited
 [watch] mainnet at block 227,096,814 (head 227,097,523, lag 709); scanned 5028, skipped 11437 blocks; 2 event(s); neardata 7227 req, 2172 rate-limited
+[watch] mainnet at block 227,097,093 (head 227,097,523, lag 430); scanned 5307, skipped 11437 blocks; 2 event(s); neardata 7639 req, 2304 rate-limited
+[watch] mainnet block 227097362: HTTP 429; retry in 4s
+[watch] mainnet block 227097363: HTTP 429; retry in 4s
+[watch] mainnet: head refresh failed (HTTP 429); keeping 227097523
