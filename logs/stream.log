@@ -27,3 +27,4 @@
 [watch] mainnet at block 227,066,877 (head 227,066,987, lag 110); scanned 5542, skipped 11455 blocks; 3 event(s); neardata 8028 req, 2465 rate-limited
 [watch] block 227,066,883  raen_trade.near  DeployContract (transaction)  new code ovi1Sn…
 [watch] mainnet: 4378 blocks behind; skipping to head 227,071,366 (blocks 227066988–227071365 not scanned)
+[watch] mainnet at block 227,071,533 (head 227,071,674, lag 141); scanned 5820, skipped 15833 blocks; 4 event(s); neardata 8436 req, 2590 rate-limited
