@@ -23,3 +23,4 @@
 [watch] mainnet: 4945 blocks behind; skipping to head 227,007,510 (blocks 227002565–227007509 not scanned)
 [watch] mainnet at block 227,007,680 (head 227,007,941, lag 261); scanned 5323, skipped 14745 blocks; 1 event(s); neardata 7679 req, 2331 rate-limited
 [watch] block 227,007,834  8bf87780e108e91333e3944103b20484d8e316799c2bb0272a6a820850646b1c  DeployGlobalContract (transaction)  new code A4ta43…
+[watch] mainnet at block 227,007,962 (head 227,009,171, lag 1209); scanned 5605, skipped 14745 blocks; 2 event(s); neardata 8076 req, 2445 rate-limited
