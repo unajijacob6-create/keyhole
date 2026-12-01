@@ -22,3 +22,4 @@
 [watch] mainnet at block 227,037,144 (head 227,037,152, lag 8); scanned 5009, skipped 13322 blocks; 1 event(s); neardata 7250 req, 2221 rate-limited
 [watch] block 227,037,197  wzec.wtoken.stg.ref-dev-team.near  UseGlobalContract (contract-receipt)
 [watch] block 227,037,387  wrhea.wtoken.stg.ref-dev-team.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,037,418 (head 227,038,235, lag 817); scanned 5283, skipped 13322 blocks; 3 event(s); neardata 7647 req, 2342 rate-limited
