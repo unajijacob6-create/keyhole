@@ -6,3 +6,5 @@
 [watch] mainnet at block 227,050,975 (head 227,052,180, lag 1205); scanned 1095, skipped 0 blocks; 0 event(s); neardata 1598 req, 492 rate-limited
 [watch] mainnet at block 227,051,255 (head 227,052,180, lag 925); scanned 1375, skipped 0 blocks; 0 event(s); neardata 1999 req, 613 rate-limited
 [watch] mainnet at block 227,051,536 (head 227,052,180, lag 644); scanned 1656, skipped 0 blocks; 0 event(s); neardata 2411 req, 744 rate-limited
+[watch] mainnet at block 227,051,812 (head 227,052,180, lag 368); scanned 1932, skipped 0 blocks; 0 event(s); neardata 2814 req, 872 rate-limited
+[watch] block 227,051,852  satman.nearlytrade.near  UseGlobalContract (contract-receipt)
