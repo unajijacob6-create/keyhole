@@ -11,3 +11,4 @@
 [watch] mainnet at block 227,052,096 (head 227,052,180, lag 84); scanned 2216, skipped 0 blocks; 1 event(s); neardata 3221 req, 995 rate-limited
 [watch] mainnet: 6575 blocks behind; skipping to head 227,058,756 (blocks 227052181–227058755 not scanned)
 [watch] block 227,058,829  longcat.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,058,930 (head 227,059,199, lag 269); scanned 2475, skipped 6575 blocks; 2 event(s); neardata 3604 req, 1114 rate-limited
