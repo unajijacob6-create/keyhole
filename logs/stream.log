@@ -6,3 +6,4 @@
 [watch] mainnet at block 227,020,215 (head 227,021,810, lag 1595); scanned 1402, skipped 0 blocks; 0 event(s); neardata 2022 req, 608 rate-limited
 [watch] mainnet at block 227,020,502 (head 227,021,810, lag 1308); scanned 1689, skipped 0 blocks; 0 event(s); neardata 2437 req, 737 rate-limited
 [watch] mainnet at block 227,020,774 (head 227,021,810, lag 1036); scanned 1961, skipped 0 blocks; 0 event(s); neardata 2837 req, 864 rate-limited
+[watch] mainnet at block 227,021,062 (head 227,021,810, lag 748); scanned 2249, skipped 0 blocks; 0 event(s); neardata 3247 req, 986 rate-limited
