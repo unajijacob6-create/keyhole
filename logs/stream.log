@@ -12,3 +12,4 @@
 [watch] mainnet at block 227,085,995 (head 227,086,304, lag 309); scanned 2500, skipped 3146 blocks; 0 event(s); neardata 3592 req, 1076 rate-limited
 [watch] mainnet at block 227,086,269 (head 227,086,304, lag 35); scanned 2774, skipped 3146 blocks; 0 event(s); neardata 3989 req, 1199 rate-limited
 [watch] mainnet: 4728 blocks behind; skipping to head 227,091,033 (blocks 227086305–227091032 not scanned)
+[watch] mainnet at block 227,091,290 (head 227,091,372, lag 82); scanned 3067, skipped 7874 blocks; 0 event(s); neardata 4408 req, 1321 rate-limited
