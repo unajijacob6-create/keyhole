@@ -14,3 +14,6 @@
 [watch] mainnet: 4728 blocks behind; skipping to head 227,091,033 (blocks 227086305–227091032 not scanned)
 [watch] mainnet at block 227,091,290 (head 227,091,372, lag 82); scanned 3067, skipped 7874 blocks; 0 event(s); neardata 4408 req, 1321 rate-limited
 [watch] mainnet at block 227,091,558 (head 227,092,306, lag 748); scanned 3335, skipped 7874 blocks; 0 event(s); neardata 4804 req, 1447 rate-limited
+[watch] mainnet at block 227,091,848 (head 227,092,306, lag 458); scanned 3625, skipped 7874 blocks; 0 event(s); neardata 5203 req, 1557 rate-limited
+[watch] block 227,092,045  vetoken000005.venear.rhealab.near  UseGlobalContract (contract-receipt)
+[watch] block 227,092,085  06ab04cd64445b10bcba029a9ffba18b8d0efabb.venear.dao  DeployContract (contract-receipt)  new code EV4eXN…
