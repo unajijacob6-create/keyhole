@@ -13,3 +13,4 @@
 [watch] block 227,058,829  longcat.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,058,930 (head 227,059,199, lag 269); scanned 2475, skipped 6575 blocks; 2 event(s); neardata 3604 req, 1114 rate-limited
 [watch] mainnet at block 227,059,204 (head 227,060,497, lag 1293); scanned 2749, skipped 6575 blocks; 2 event(s); neardata 4000 req, 1235 rate-limited
+[watch] mainnet at block 227,059,493 (head 227,060,497, lag 1004); scanned 3038, skipped 6575 blocks; 2 event(s); neardata 4412 req, 1358 rate-limited
