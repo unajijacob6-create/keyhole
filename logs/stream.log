@@ -19,3 +19,6 @@
 [watch] mainnet: 4665 blocks behind; skipping to head 227,036,795 (blocks 227032130–227036794 not scanned)
 [watch] mainnet at block 227,036,880 (head 227,036,883, lag 3); scanned 4745, skipped 13322 blocks; 0 event(s); neardata 6856 req, 2092 rate-limited
 [watch] block 227,037,074  wtoken.stg.ref-dev-team.near  DeployGlobalContract (contract-receipt)  new code C687eb…
+[watch] mainnet at block 227,037,144 (head 227,037,152, lag 8); scanned 5009, skipped 13322 blocks; 1 event(s); neardata 7250 req, 2221 rate-limited
+[watch] block 227,037,197  wzec.wtoken.stg.ref-dev-team.near  UseGlobalContract (contract-receipt)
+[watch] block 227,037,387  wrhea.wtoken.stg.ref-dev-team.near  UseGlobalContract (contract-receipt)
