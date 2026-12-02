@@ -1,40 +1,4 @@
-[watch] mainnet from block 227,111,125; watching (none); network-wide deploy feed on
-[watch] mainnet at block 227,111,413 (head 227,111,419, lag 6); scanned 288, skipped 0 blocks; 0 event(s); neardata 410 req, 113 rate-limited
-[watch] mainnet at block 227,111,683 (head 227,112,216, lag 533); scanned 558, skipped 0 blocks; 0 event(s); neardata 812 req, 245 rate-limited
-[watch] mainnet at block 227,111,970 (head 227,112,216, lag 246); scanned 845, skipped 0 blocks; 0 event(s); neardata 1222 req, 368 rate-limited
-[watch] mainnet: 3084 blocks behind; skipping to head 227,115,301 (blocks 227112217–227115300 not scanned)
-[watch] mainnet at block 227,115,318 (head 227,115,321, lag 3); scanned 1109, skipped 3084 blocks; 0 event(s); neardata 1611 req, 491 rate-limited
-[watch] mainnet at block 227,115,594 (head 227,115,750, lag 156); scanned 1385, skipped 3084 blocks; 0 event(s); neardata 2014 req, 616 rate-limited
-[watch] mainnet at block 227,115,874 (head 227,117,037, lag 1163); scanned 1665, skipped 3084 blocks; 0 event(s); neardata 2422 req, 743 rate-limited
-[watch] mainnet at block 227,116,160 (head 227,117,037, lag 877); scanned 1951, skipped 3084 blocks; 0 event(s); neardata 2835 req, 870 rate-limited
-[watch] block 227,116,371  john31337.near  DeployContract (transaction)  new code GKot5h…
-[watch] block 227,116,375  vow_token.near  DeployContract (transaction)  new code GKot5h…
-[watch] mainnet at block 227,116,430 (head 227,117,037, lag 607); scanned 2221, skipped 3084 blocks; 2 event(s); neardata 3230 req, 994 rate-limited
-[watch] mainnet at block 227,116,706 (head 227,117,037, lag 331); scanned 2497, skipped 3084 blocks; 2 event(s); neardata 3629 req, 1117 rate-limited
-[watch] block 227,116,764  mob.sputnik-dao.near  UseGlobalContract (contract-receipt)
-[watch] mainnet at block 227,116,991 (head 227,117,037, lag 46); scanned 2782, skipped 3084 blocks; 3 event(s); neardata 4044 req, 1248 rate-limited
-[watch] mainnet: 4892 blocks behind; skipping to head 227,121,930 (blocks 227117038–227121929 not scanned)
-[watch] mainnet at block 227,122,149 (head 227,122,380, lag 231); scanned 3048, skipped 7976 blocks; 3 event(s); neardata 4428 req, 1361 rate-limited
-[watch] mainnet at block 227,122,432 (head 227,123,662, lag 1230); scanned 3331, skipped 7976 blocks; 3 event(s); neardata 4838 req, 1487 rate-limited
-[watch] mainnet at block 227,122,703 (head 227,123,662, lag 959); scanned 3602, skipped 7976 blocks; 3 event(s); neardata 5241 req, 1618 rate-limited
-[watch] block 227,122,880  3a4783f82432.user0.tmplr.near  UseGlobalContract (contract-receipt)
-[watch] mainnet at block 227,122,991 (head 227,123,662, lag 671); scanned 3890, skipped 7976 blocks; 4 event(s); neardata 5654 req, 1744 rate-limited
-[watch] mainnet at block 227,123,261 (head 227,123,662, lag 401); scanned 4160, skipped 7976 blocks; 4 event(s); neardata 6047 req, 1867 rate-limited
-[watch] mainnet at block 227,123,537 (head 227,123,662, lag 125); scanned 4436, skipped 7976 blocks; 4 event(s); neardata 6447 req, 1990 rate-limited
-[watch] mainnet: 4957 blocks behind; skipping to head 227,128,620 (blocks 227123663–227128619 not scanned)
-[watch] mainnet at block 227,128,779 (head 227,128,966, lag 187); scanned 4721, skipped 12933 blocks; 4 event(s); neardata 6852 req, 2106 rate-limited
-[watch] mainnet at block 227,129,047 (head 227,129,973, lag 926); scanned 4989, skipped 12933 blocks; 4 event(s); neardata 7250 req, 2235 rate-limited
-[watch] mainnet at block 227,129,333 (head 227,129,973, lag 640); scanned 5275, skipped 12933 blocks; 4 event(s); neardata 7661 req, 2359 rate-limited
-[watch] mainnet at block 227,129,608 (head 227,129,973, lag 365); scanned 5550, skipped 12933 blocks; 4 event(s); neardata 8065 req, 2489 rate-limited
-[watch] mainnet at block 227,129,895 (head 227,129,973, lag 78); scanned 5837, skipped 12933 blocks; 4 event(s); neardata 8474 req, 2610 rate-limited
-[watch] mainnet: 3843 blocks behind; skipping to head 227,133,817 (blocks 227129974–227133816 not scanned)
-[watch] mainnet at block 227,134,001 (head 227,134,267, lag 266); scanned 6100, skipped 16776 blocks; 4 event(s); neardata 8866 req, 2736 rate-limited
-[watch] mainnet at block 227,134,278 (head 227,135,608, lag 1330); scanned 6377, skipped 16776 blocks; 4 event(s); neardata 9267 req, 2859 rate-limited
-[watch] mainnet at block 227,134,568 (head 227,135,608, lag 1040); scanned 6667, skipped 16776 blocks; 4 event(s); neardata 9677 req, 2979 rate-limited
-[watch] mainnet at block 227,134,842 (head 227,135,608, lag 766); scanned 6941, skipped 16776 blocks; 4 event(s); neardata 10078 req, 3105 rate-limited
-[watch] mainnet at block 227,135,127 (head 227,135,608, lag 481); scanned 7226, skipped 16776 blocks; 4 event(s); neardata 10491 req, 3234 rate-limited
-[watch] mainnet at block 227,135,413 (head 227,135,608, lag 195); scanned 7512, skipped 16776 blocks; 4 event(s); neardata 10901 req, 3357 rate-limited
-[watch] mainnet: 5047 blocks behind; skipping to head 227,140,656 (blocks 227135609–227140655 not scanned)
-[watch] mainnet at block 227,140,734 (head 227,140,763, lag 29); scanned 7786, skipped 21823 blocks; 4 event(s); neardata 11298 req, 3477 rate-limited
-[watch] mainnet stopped after 17408s; 4 event(s) reported
-stream watcher exited with code 0 after 17484s
+[watch] mainnet from block 227,141,951; watching (none); network-wide deploy feed on
+[watch] mainnet block 227141967: HTTP 429; retry in 4s
+[watch] mainnet block 227141968: HTTP 429; retry in 4s
+[watch] mainnet block 227141969: HTTP 429; retry in 4s
