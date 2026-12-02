@@ -13,3 +13,4 @@
 [watch] mainnet at block 227,270,762 (head 227,271,780, lag 1018); scanned 2202, skipped 4156 blocks; 2 event(s); neardata 3188 req, 970 rate-limited
 [watch] mainnet at block 227,271,029 (head 227,271,780, lag 751); scanned 2469, skipped 4156 blocks; 2 event(s); neardata 3576 req, 1092 rate-limited
 [watch] block 227,271,267  zai.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,271,308 (head 227,271,780, lag 472); scanned 2748, skipped 4156 blocks; 3 event(s); neardata 3975 req, 1211 rate-limited
