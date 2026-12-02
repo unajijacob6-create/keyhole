@@ -22,3 +22,4 @@
 [watch] mainnet at block 227,250,651 (head 227,251,739, lag 1088); scanned 3444, skipped 13837 blocks; 0 event(s); neardata 4827 req, 1355 rate-limited
 [watch] block 227,250,927  gear.enleap.near  DeployContract (transaction)  new code 7By8W2…
 [watch] mainnet at block 227,250,939 (head 227,251,739, lag 800); scanned 3732, skipped 13837 blocks; 1 event(s); neardata 5234 req, 1475 rate-limited
+[watch] mainnet at block 227,251,218 (head 227,251,739, lag 521); scanned 4011, skipped 13837 blocks; 1 event(s); neardata 5635 req, 1596 rate-limited
