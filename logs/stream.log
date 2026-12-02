@@ -1,38 +1,4 @@
-[watch] mainnet from block 227,141,951; watching (none); network-wide deploy feed on
-[watch] mainnet block 227141967: HTTP 429; retry in 4s
-[watch] mainnet block 227141968: HTTP 429; retry in 4s
-[watch] mainnet block 227141969: HTTP 429; retry in 4s
-[watch] mainnet at block 227,142,210 (head 227,142,423, lag 213); scanned 259, skipped 0 blocks; 0 event(s); neardata 392 req, 124 rate-limited
-[watch] mainnet at block 227,142,493 (head 227,143,841, lag 1348); scanned 542, skipped 0 blocks; 0 event(s); neardata 804 req, 252 rate-limited
-[watch] mainnet at block 227,142,770 (head 227,143,841, lag 1071); scanned 819, skipped 0 blocks; 0 event(s); neardata 1210 req, 380 rate-limited
-[watch] mainnet at block 227,143,049 (head 227,143,841, lag 792); scanned 1098, skipped 0 blocks; 0 event(s); neardata 1612 req, 503 rate-limited
-[watch] mainnet at block 227,143,322 (head 227,143,841, lag 519); scanned 1371, skipped 0 blocks; 0 event(s); neardata 2015 req, 633 rate-limited
-[watch] mainnet at block 227,143,606 (head 227,143,841, lag 235); scanned 1655, skipped 0 blocks; 0 event(s); neardata 2423 req, 758 rate-limited
-[watch] mainnet: 5483 blocks behind; skipping to head 227,149,325 (blocks 227143842–227149324 not scanned)
-[watch] mainnet at block 227,149,357 (head 227,149,433, lag 76); scanned 1923, skipped 5483 blocks; 0 event(s); neardata 2818 req, 882 rate-limited
-[watch] mainnet at block 227,149,636 (head 227,149,762, lag 126); scanned 2202, skipped 5483 blocks; 0 event(s); neardata 3221 req, 1004 rate-limited
-[watch] mainnet at block 227,149,908 (head 227,151,069, lag 1161); scanned 2474, skipped 5483 blocks; 0 event(s); neardata 3621 req, 1132 rate-limited
-[watch] mainnet at block 227,150,191 (head 227,151,069, lag 878); scanned 2757, skipped 5483 blocks; 0 event(s); neardata 4031 req, 1258 rate-limited
-[watch] mainnet at block 227,150,469 (head 227,151,069, lag 600); scanned 3035, skipped 5483 blocks; 0 event(s); neardata 4437 req, 1386 rate-limited
-[watch] mainnet at block 227,150,760 (head 227,151,069, lag 309); scanned 3326, skipped 5483 blocks; 0 event(s); neardata 4848 req, 1507 rate-limited
-[watch] mainnet at block 227,151,047 (head 227,151,069, lag 22); scanned 3613, skipped 5483 blocks; 0 event(s); neardata 5261 req, 1632 rate-limited
-[watch] mainnet: 4954 blocks behind; skipping to head 227,156,024 (blocks 227151070–227156023 not scanned)
-[watch] mainnet at block 227,156,258 (head 227,156,494, lag 236); scanned 3870, skipped 10437 blocks; 0 event(s); neardata 5650 req, 1761 rate-limited
-[watch] mainnet at block 227,156,539 (head 227,157,912, lag 1373); scanned 4151, skipped 10437 blocks; 0 event(s); neardata 6061 req, 1889 rate-limited
-[watch] mainnet at block 227,156,821 (head 227,157,912, lag 1091); scanned 4433, skipped 10437 blocks; 0 event(s); neardata 6467 req, 2014 rate-limited
-[watch] mainnet at block 227,157,109 (head 227,157,912, lag 803); scanned 4721, skipped 10437 blocks; 0 event(s); neardata 6878 req, 2136 rate-limited
-[watch] mainnet at block 227,157,378 (head 227,157,912, lag 534); scanned 4990, skipped 10437 blocks; 0 event(s); neardata 7275 req, 2265 rate-limited
-[watch] mainnet at block 227,157,665 (head 227,157,912, lag 247); scanned 5277, skipped 10437 blocks; 0 event(s); neardata 7683 req, 2385 rate-limited
-[watch] mainnet: 5410 blocks behind; skipping to head 227,163,323 (blocks 227157913–227163322 not scanned)
-[watch] mainnet at block 227,163,347 (head 227,163,452, lag 105); scanned 5549, skipped 15847 blocks; 0 event(s); neardata 8072 req, 2499 rate-limited
-[watch] mainnet at block 227,163,613 (head 227,163,876, lag 263); scanned 5815, skipped 15847 blocks; 0 event(s); neardata 8468 req, 2627 rate-limited
-[watch] mainnet at block 227,163,900 (head 227,165,497, lag 1597); scanned 6102, skipped 15847 blocks; 0 event(s); neardata 8876 req, 2747 rate-limited
-[watch] mainnet at block 227,164,180 (head 227,165,497, lag 1317); scanned 6382, skipped 15847 blocks; 0 event(s); neardata 9280 req, 2872 rate-limited
-[watch] mainnet at block 227,164,464 (head 227,165,497, lag 1033); scanned 6666, skipped 15847 blocks; 0 event(s); neardata 9689 req, 2997 rate-limited
-[watch] mainnet at block 227,164,741 (head 227,165,497, lag 756); scanned 6943, skipped 15847 blocks; 0 event(s); neardata 10092 req, 3123 rate-limited
-[watch] mainnet at block 227,165,028 (head 227,165,497, lag 469); scanned 7230, skipped 15847 blocks; 0 event(s); neardata 10502 req, 3246 rate-limited
-[watch] mainnet at block 227,165,296 (head 227,165,497, lag 201); scanned 7498, skipped 15847 blocks; 0 event(s); neardata 10893 req, 3369 rate-limited
-[watch] mainnet: 6256 blocks behind; skipping to head 227,171,754 (blocks 227165498–227171753 not scanned)
-[watch] mainnet at block 227,171,812 (head 227,171,859, lag 47); scanned 7758, skipped 22103 blocks; 0 event(s); neardata 11282 req, 3494 rate-limited
-[watch] mainnet stopped after 17404s; 0 event(s) reported
-stream watcher exited with code 0 after 17445s
+[watch] mainnet from block 227,172,872; watching (none); network-wide deploy feed on
+[watch] mainnet block 227172886: HTTP 429; retry in 4s
+[watch] mainnet block 227172887: HTTP 429; retry in 4s
+[watch] mainnet block 227172888: HTTP 429; retry in 4s
