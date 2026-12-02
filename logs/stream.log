@@ -1,3 +1,5 @@
 [watch] mainnet from block 227,264,404; watching (none); network-wide deploy feed on
 [watch] mainnet block 227264420: HTTP 429; retry in 4s
 [watch] mainnet at block 227,264,684 (head 227,264,785, lag 101); scanned 280, skipped 0 blocks; 0 event(s); neardata 404 req, 115 rate-limited
+[watch] mainnet at block 227,264,952 (head 227,265,868, lag 916); scanned 548, skipped 0 blocks; 0 event(s); neardata 801 req, 243 rate-limited
+[watch] block 227,265,162  implicit_57361a2a0ab9d339927745dc.auth.peerfolio.near  UseGlobalContract (transaction)
