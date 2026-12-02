@@ -23,3 +23,5 @@
 [watch] mainnet at block 227,219,823 (head 227,219,927, lag 104); scanned 5366, skipped 11012 blocks; 1 event(s); neardata 7708 req, 2320 rate-limited
 [watch] mainnet: 3472 blocks behind; skipping to head 227,223,400 (blocks 227219928–227223399 not scanned)
 [watch] mainnet at block 227,223,568 (head 227,223,817, lag 249); scanned 5639, skipped 14484 blocks; 1 event(s); neardata 8102 req, 2437 rate-limited
+[watch] mainnet at block 227,223,846 (head 227,224,966, lag 1120); scanned 5917, skipped 14484 blocks; 1 event(s); neardata 8505 req, 2560 rate-limited
+[watch] block 227,224,098  coin.jellykit.near  UseGlobalContract (transaction)
