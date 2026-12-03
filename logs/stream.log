@@ -14,3 +14,5 @@
 [watch] mainnet at block 227,335,819 (head 227,336,606, lag 787); scanned 3088, skipped 7110 blocks; 1 event(s); neardata 4456 req, 1352 rate-limited
 [watch] block 227,335,824  houseofstakes.near  DeployContract (contract-receipt)  new code GKot5h…
 [watch] mainnet at block 227,336,088 (head 227,336,606, lag 518); scanned 3357, skipped 7110 blocks; 2 event(s); neardata 4858 req, 1485 rate-limited
+[watch] mainnet at block 227,336,358 (head 227,336,606, lag 248); scanned 3627, skipped 7110 blocks; 2 event(s); neardata 5247 req, 1604 rate-limited
+[watch] mainnet: 3337 blocks behind; skipping to head 227,339,944 (blocks 227336607–227339943 not scanned)
