@@ -14,3 +14,4 @@
 [watch] block 227,424,085  hpm2g.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,424,123 (head 227,425,333, lag 1210); scanned 3091, skipped 6942 blocks; 2 event(s); neardata 4475 req, 1366 rate-limited
 [watch] block 227,424,132  hpm2g.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,424,403 (head 227,425,333, lag 930); scanned 3371, skipped 6942 blocks; 3 event(s); neardata 4881 req, 1492 rate-limited
