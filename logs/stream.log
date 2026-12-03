@@ -32,3 +32,6 @@
 [watch] mainnet at block 227,380,420 (head 227,381,510, lag 1090); scanned 7258, skipped 17686 blocks; 3 event(s); neardata 10481 req, 3198 rate-limited
 [watch] mainnet at block 227,380,702 (head 227,381,510, lag 808); scanned 7540, skipped 17686 blocks; 3 event(s); neardata 10886 req, 3321 rate-limited
 [watch] block 227,380,835  bodyguard-2.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,380,987 (head 227,381,510, lag 523); scanned 7825, skipped 17686 blocks; 4 event(s); neardata 11291 req, 3441 rate-limited
+[watch] mainnet stopped after 17401s; 4 event(s) reported
+stream watcher exited with code 0 after 17456s
