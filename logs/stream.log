@@ -24,3 +24,4 @@
 [watch] block 227,341,295  treasury.symbio-fcef733893.near  DeployContract (transaction)  new code AwLEfg…
 [watch] mainnet at block 227,341,357 (head 227,341,504, lag 147); scanned 5289, skipped 10447 blocks; 3 event(s); neardata 7652 req, 2341 rate-limited
 [watch] mainnet: 4284 blocks behind; skipping to head 227,345,789 (blocks 227341505–227345788 not scanned)
+[watch] mainnet at block 227,345,916 (head 227,346,179, lag 263); scanned 5564, skipped 14731 blocks; 3 event(s); neardata 8047 req, 2457 rate-limited
