@@ -31,3 +31,6 @@
 [watch] mainnet at block 227,320,774 (head 227,321,943, lag 1169); scanned 7135, skipped 18595 blocks; 0 event(s); neardata 10413 req, 3242 rate-limited
 [watch] mainnet at block 227,321,048 (head 227,321,943, lag 895); scanned 7409, skipped 18595 blocks; 0 event(s); neardata 10817 req, 3372 rate-limited
 [watch] block 227,321,180  28ffaa8d4767f0d3.trade.unrlzd.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,321,320 (head 227,321,943, lag 623); scanned 7681, skipped 18595 blocks; 1 event(s); neardata 11219 req, 3502 rate-limited
+[watch] mainnet stopped after 17409s; 1 event(s) reported
+stream watcher exited with code 0 after 17443s
