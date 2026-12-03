@@ -8,3 +8,4 @@
 [watch] mainnet at block 227,357,142 (head 227,358,141, lag 999); scanned 1666, skipped 0 blocks; 1 event(s); neardata 2430 req, 752 rate-limited
 [watch] block 227,357,268  ex.newdexhq.near  DeployContract (transaction)  new code 7Cw3rB…
 [watch] mainnet at block 227,357,419 (head 227,358,141, lag 722); scanned 1943, skipped 0 blocks; 2 event(s); neardata 2831 req, 875 rate-limited
+[watch] mainnet at block 227,357,700 (head 227,358,141, lag 441); scanned 2224, skipped 0 blocks; 2 event(s); neardata 3238 req, 1002 rate-limited
