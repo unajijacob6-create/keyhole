@@ -21,3 +21,5 @@
 [watch] mainnet at block 227,396,916 (head 227,396,932, lag 16); scanned 3321, skipped 8542 blocks; 6 event(s); neardata 4812 req, 1468 rate-limited
 [watch] mainnet at block 227,397,199 (head 227,397,238, lag 39); scanned 3604, skipped 8542 blocks; 6 event(s); neardata 5221 req, 1593 rate-limited
 [watch] mainnet at block 227,397,470 (head 227,398,333, lag 863); scanned 3875, skipped 8542 blocks; 6 event(s); neardata 5622 req, 1723 rate-limited
+[watch] mainnet at block 227,397,748 (head 227,398,333, lag 585); scanned 4153, skipped 8542 blocks; 6 event(s); neardata 6015 req, 1837 rate-limited
+[watch] block 227,397,859  ff2b423e5d9098042ae2ad104160908dc5d6016244e81f5e27dc6f734537e3fb  DeployContract (transaction)  new code HHqu8A…
