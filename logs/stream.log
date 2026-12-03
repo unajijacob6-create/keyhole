@@ -21,3 +21,5 @@
 [watch] mainnet: 4731 blocks behind; skipping to head 227,430,065 (blocks 227425334–227430064 not scanned)
 [watch] mainnet at block 227,430,255 (head 227,430,281, lag 26); scanned 4492, skipped 11673 blocks; 3 event(s); neardata 6517 req, 2003 rate-limited
 [watch] mainnet at block 227,430,540 (head 227,430,904, lag 364); scanned 4777, skipped 11673 blocks; 3 event(s); neardata 6931 req, 2131 rate-limited
+[watch] block 227,430,789  0430b5406808.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,430,830 (head 227,430,904, lag 74); scanned 5067, skipped 11673 blocks; 4 event(s); neardata 7339 req, 2250 rate-limited
