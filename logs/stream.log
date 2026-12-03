@@ -10,3 +10,5 @@
 [watch] mainnet at block 227,416,348 (head 227,416,650, lag 302); scanned 2258, skipped 0 blocks; 1 event(s); neardata 3263 req, 994 rate-limited
 [watch] mainnet at block 227,416,629 (head 227,416,650, lag 21); scanned 2539, skipped 0 blocks; 1 event(s); neardata 3675 req, 1124 rate-limited
 [watch] mainnet: 6942 blocks behind; skipping to head 227,423,593 (blocks 227416651–227423592 not scanned)
+[watch] mainnet at block 227,423,832 (head 227,424,041, lag 209); scanned 2800, skipped 6942 blocks; 1 event(s); neardata 4066 req, 1249 rate-limited
+[watch] block 227,424,085  hpm2g.sputnik-dao.near  UseGlobalContract (contract-receipt)
