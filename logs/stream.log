@@ -22,3 +22,4 @@
 [watch] mainnet at block 227,367,711 (head 227,369,390, lag 1679); scanned 5013, skipped 7222 blocks; 2 event(s); neardata 7275 req, 2243 rate-limited
 [watch] mainnet at block 227,367,991 (head 227,369,390, lag 1399); scanned 5293, skipped 7222 blocks; 2 event(s); neardata 7679 req, 2367 rate-limited
 [watch] block 227,368,165  busters.wristory.near  DeployContract (transaction)  new code 4AVV1K…
+[watch] mainnet at block 227,368,286 (head 227,369,390, lag 1104); scanned 5588, skipped 7222 blocks; 3 event(s); neardata 8080 req, 2473 rate-limited
