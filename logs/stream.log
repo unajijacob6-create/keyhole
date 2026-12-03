@@ -3,3 +3,6 @@
 [watch] mainnet at block 227,385,600 (head 227,386,778, lag 1178); scanned 547, skipped 0 blocks; 0 event(s); neardata 802 req, 242 rate-limited
 [watch] block 227,385,657  mmnpyu3.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] block 227,385,830  qnear.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,385,901 (head 227,386,778, lag 877); scanned 848, skipped 0 blocks; 2 event(s); neardata 1205 req, 344 rate-limited
+[watch] block 227,385,960  mmntv44.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] block 227,385,977  quanear.nearlytrade.near  UseGlobalContract (contract-receipt)
