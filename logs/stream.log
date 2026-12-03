@@ -4,3 +4,4 @@
 [watch] block 227,414,905  qgoat.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,414,930 (head 227,416,650, lag 1720); scanned 840, skipped 0 blocks; 1 event(s); neardata 1212 req, 361 rate-limited
 [watch] mainnet at block 227,415,211 (head 227,416,650, lag 1439); scanned 1121, skipped 0 blocks; 1 event(s); neardata 1622 req, 489 rate-limited
+[watch] mainnet at block 227,415,497 (head 227,416,650, lag 1153); scanned 1407, skipped 0 blocks; 1 event(s); neardata 2036 req, 618 rate-limited
