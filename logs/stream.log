@@ -30,3 +30,5 @@
 [watch] mainnet at block 227,379,876 (head 227,379,958, lag 82); scanned 6714, skipped 17686 blocks; 3 event(s); neardata 9699 req, 2963 rate-limited
 [watch] mainnet at block 227,380,144 (head 227,380,284, lag 140); scanned 6982, skipped 17686 blocks; 3 event(s); neardata 10090 req, 3084 rate-limited
 [watch] mainnet at block 227,380,420 (head 227,381,510, lag 1090); scanned 7258, skipped 17686 blocks; 3 event(s); neardata 10481 req, 3198 rate-limited
+[watch] mainnet at block 227,380,702 (head 227,381,510, lag 808); scanned 7540, skipped 17686 blocks; 3 event(s); neardata 10886 req, 3321 rate-limited
+[watch] block 227,380,835  bodyguard-2.nearlytrade.near  UseGlobalContract (contract-receipt)
