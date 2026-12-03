@@ -16,3 +16,4 @@
 [watch] block 227,424,132  hpm2g.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,424,403 (head 227,425,333, lag 930); scanned 3371, skipped 6942 blocks; 3 event(s); neardata 4881 req, 1492 rate-limited
 [watch] mainnet at block 227,424,686 (head 227,425,333, lag 647); scanned 3654, skipped 6942 blocks; 3 event(s); neardata 5291 req, 1620 rate-limited
+[watch] mainnet at block 227,424,966 (head 227,425,333, lag 367); scanned 3934, skipped 6942 blocks; 3 event(s); neardata 5698 req, 1747 rate-limited
