@@ -1,2 +1,4 @@
 [watch] mainnet from block 227,414,090; watching (none); network-wide deploy feed on
 [watch] mainnet at block 227,414,357 (head 227,414,780, lag 423); scanned 267, skipped 0 blocks; 0 event(s); neardata 398 req, 121 rate-limited
+[watch] mainnet at block 227,414,655 (head 227,414,780, lag 125); scanned 565, skipped 0 blocks; 0 event(s); neardata 807 req, 232 rate-limited
+[watch] block 227,414,905  qgoat.nearlytrade.near  UseGlobalContract (contract-receipt)
