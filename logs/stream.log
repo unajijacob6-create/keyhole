@@ -1,2 +1,5 @@
 [watch] mainnet from block 227,385,053; watching (none); network-wide deploy feed on
 [watch] mainnet at block 227,385,326 (head 227,385,513, lag 187); scanned 273, skipped 0 blocks; 0 event(s); neardata 401 req, 117 rate-limited
+[watch] mainnet at block 227,385,600 (head 227,386,778, lag 1178); scanned 547, skipped 0 blocks; 0 event(s); neardata 802 req, 242 rate-limited
+[watch] block 227,385,657  mmnpyu3.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] block 227,385,830  qnear.nearlytrade.near  UseGlobalContract (contract-receipt)
