@@ -7,3 +7,4 @@
 [watch] mainnet at block 227,327,330 (head 227,328,301, lag 971); scanned 1709, skipped 0 blocks; 0 event(s); neardata 2436 req, 715 rate-limited
 [watch] block 227,327,533  06f1bc5ed2d6.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,327,600 (head 227,328,301, lag 701); scanned 1979, skipped 0 blocks; 1 event(s); neardata 2838 req, 848 rate-limited
+[watch] mainnet at block 227,327,886 (head 227,328,301, lag 415); scanned 2265, skipped 0 blocks; 1 event(s); neardata 3253 req, 976 rate-limited
