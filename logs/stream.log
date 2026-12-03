@@ -43,3 +43,7 @@
 [watch] block 227,408,421  quantum.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,408,666 (head 227,409,193, lag 527); scanned 7160, skipped 16453 blocks; 13 event(s); neardata 10407 req, 3210 rate-limited
 [watch] mainnet at block 227,408,953 (head 227,409,193, lag 240); scanned 7447, skipped 16453 blocks; 13 event(s); neardata 10818 req, 3334 rate-limited
+[watch] mainnet: 3857 blocks behind; skipping to head 227,413,051 (blocks 227409194–227413050 not scanned)
+[watch] mainnet at block 227,413,075 (head 227,413,149, lag 74); scanned 7712, skipped 20310 blocks; 13 event(s); neardata 11211 req, 3459 rate-limited
+[watch] mainnet stopped after 17401s; 13 event(s) reported
+stream watcher exited with code 0 after 17447s
