@@ -33,3 +33,5 @@
 [watch] block 227,402,783  pqc.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,402,996 (head 227,403,708, lag 712); scanned 5518, skipped 12425 blocks; 10 event(s); neardata 8004 req, 2456 rate-limited
 [watch] mainnet at block 227,403,266 (head 227,403,708, lag 442); scanned 5788, skipped 12425 blocks; 10 event(s); neardata 8408 req, 2590 rate-limited
+[watch] mainnet at block 227,403,551 (head 227,403,708, lag 157); scanned 6073, skipped 12425 blocks; 10 event(s); neardata 8819 req, 2716 rate-limited
+[watch] mainnet: 4028 blocks behind; skipping to head 227,407,737 (blocks 227403709–227407736 not scanned)
