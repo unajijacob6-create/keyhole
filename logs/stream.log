@@ -9,3 +9,5 @@
 [watch] mainnet at block 227,386,179 (head 227,386,778, lag 599); scanned 1126, skipped 0 blocks; 4 event(s); neardata 1609 req, 471 rate-limited
 [watch] mainnet at block 227,386,461 (head 227,386,778, lag 317); scanned 1408, skipped 0 blocks; 4 event(s); neardata 2016 req, 596 rate-limited
 [watch] block 227,386,630  mmh2f01.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,386,737 (head 227,386,778, lag 41); scanned 1684, skipped 0 blocks; 5 event(s); neardata 2424 req, 727 rate-limited
+[watch] mainnet: 4516 blocks behind; skipping to head 227,391,295 (blocks 227386779–227391294 not scanned)
