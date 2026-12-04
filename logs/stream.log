@@ -29,3 +29,5 @@
 [watch] mainnet at block 227,493,845 (head 227,494,902, lag 1057); scanned 5786, skipped 14677 blocks; 0 event(s); neardata 8362 req, 2544 rate-limited
 [watch] mainnet at block 227,494,117 (head 227,494,902, lag 785); scanned 6058, skipped 14677 blocks; 0 event(s); neardata 8764 req, 2674 rate-limited
 [watch] block 227,494,265  paleogarci.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,494,403 (head 227,494,902, lag 499); scanned 6344, skipped 14677 blocks; 1 event(s); neardata 9179 req, 2803 rate-limited
+[watch] block 227,494,610  23662be0a306.user0.tmplr.near  UseGlobalContract (contract-receipt)
