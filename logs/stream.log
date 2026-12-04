@@ -27,3 +27,5 @@
 [watch] mainnet: 3621 blocks behind; skipping to head 227,493,285 (blocks 227489664–227493284 not scanned)
 [watch] mainnet at block 227,493,554 (head 227,493,719, lag 165); scanned 5495, skipped 14677 blocks; 0 event(s); neardata 7956 req, 2429 rate-limited
 [watch] mainnet at block 227,493,845 (head 227,494,902, lag 1057); scanned 5786, skipped 14677 blocks; 0 event(s); neardata 8362 req, 2544 rate-limited
+[watch] mainnet at block 227,494,117 (head 227,494,902, lag 785); scanned 6058, skipped 14677 blocks; 0 event(s); neardata 8764 req, 2674 rate-limited
+[watch] block 227,494,265  paleogarci.sputnik-dao.near  UseGlobalContract (contract-receipt)
