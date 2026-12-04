@@ -3,3 +3,4 @@
 [watch] mainnet block 227443073: HTTP 429; retry in 4s
 [watch] mainnet at block 227,443,326 (head 227,443,526, lag 200); scanned 268, skipped 0 blocks; 0 event(s); neardata 389 req, 110 rate-limited
 [watch] mainnet at block 227,443,607 (head 227,444,857, lag 1250); scanned 549, skipped 0 blocks; 0 event(s); neardata 799 req, 238 rate-limited
+[watch] mainnet at block 227,443,883 (head 227,444,857, lag 974); scanned 825, skipped 0 blocks; 0 event(s); neardata 1201 req, 365 rate-limited
