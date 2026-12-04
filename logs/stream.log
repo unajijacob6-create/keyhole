@@ -13,3 +13,4 @@
 [watch] block 227,536,070  nonsp.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,536,331 (head 227,537,819, lag 1488); scanned 1934, skipped 0 blocks; 7 event(s); neardata 2654 req, 709 rate-limited
 [watch] mainnet at block 227,536,677 (head 227,537,819, lag 1142); scanned 2280, skipped 0 blocks; 7 event(s); neardata 3118 req, 826 rate-limited
+[watch] mainnet at block 227,536,946 (head 227,537,819, lag 873); scanned 2549, skipped 0 blocks; 7 event(s); neardata 3518 req, 957 rate-limited
