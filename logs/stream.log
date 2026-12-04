@@ -3,3 +3,8 @@
 [watch] mainnet at block 227,534,997 (head 227,535,496, lag 499); scanned 600, skipped 0 blocks; 0 event(s); neardata 847 req, 237 rate-limited
 [watch] mainnet at block 227,535,371 (head 227,535,496, lag 125); scanned 974, skipped 0 blocks; 0 event(s); neardata 1334 req, 349 rate-limited
 [watch] block 227,535,580  zz.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,535,688 (head 227,537,819, lag 2131); scanned 1291, skipped 0 blocks; 1 event(s); neardata 1774 req, 471 rate-limited
+[watch] block 227,535,767  qzk1x4r7t9p2m3n5b8v6c1l0j2h4g6f8d1.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 227,535,818  qzk1x4r7t9p2m3n5b8v6c1l0j2h4g6f8d1.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] block 227,535,894  qzk9y8u7i6o5p4a3s2d1f0g9h8j7k6l5m.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 227,535,946  qzk9y8u7i6o5p4a3s2d1f0g9h8j7k6l5m.bulkpayment.near  UseGlobalContract (contract-receipt)
