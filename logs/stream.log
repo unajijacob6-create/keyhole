@@ -25,3 +25,6 @@
 [watch] mainnet at block 227,459,773 (head 227,460,841, lag 1068); scanned 5002, skipped 11713 blocks; 1 event(s); neardata 7273 req, 2245 rate-limited
 [watch] mainnet at block 227,460,042 (head 227,460,841, lag 799); scanned 5271, skipped 11713 blocks; 1 event(s); neardata 7675 req, 2378 rate-limited
 [watch] mainnet at block 227,460,331 (head 227,460,841, lag 510); scanned 5560, skipped 11713 blocks; 1 event(s); neardata 8086 req, 2500 rate-limited
+[watch] mainnet at block 227,460,602 (head 227,460,841, lag 239); scanned 5831, skipped 11713 blocks; 1 event(s); neardata 8491 req, 2633 rate-limited
+[watch] block 227,460,751  dew-20.aa-dew.near  UseGlobalContract (contract-receipt)
+[watch] mainnet: 5188 blocks behind; skipping to head 227,466,030 (blocks 227460842–227466029 not scanned)
