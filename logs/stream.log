@@ -1,2 +1,3 @@
 [watch] mainnet from block 227,503,894; watching (none); network-wide deploy feed on
 [watch] mainnet block 227503910: HTTP 429; retry in 4s
+[watch] mainnet at block 227,504,156 (head 227,504,367, lag 211); scanned 262, skipped 0 blocks; 0 event(s); neardata 388 req, 116 rate-limited
