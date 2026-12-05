@@ -4,3 +4,5 @@
 [watch] mainnet at block 227,595,108 (head 227,597,096, lag 1988); scanned 842, skipped 0 blocks; 0 event(s); neardata 1208 req, 354 rate-limited
 [watch] mainnet at block 227,595,405 (head 227,597,096, lag 1691); scanned 1139, skipped 0 blocks; 0 event(s); neardata 1614 req, 464 rate-limited
 [watch] block 227,595,602  busters2.wristory.near  DeployContract (transaction)  new code CYGNrf…
+[watch] mainnet at block 227,595,679 (head 227,597,096, lag 1417); scanned 1413, skipped 0 blocks; 1 event(s); neardata 2016 req, 591 rate-limited
+[watch] block 227,595,932  4da4ad12aff6.user0.tmplr.near  UseGlobalContract (contract-receipt)
