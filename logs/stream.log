@@ -34,3 +34,7 @@
 [watch] mainnet at block 227,619,015 (head 227,619,703, lag 688); scanned 7191, skipped 17558 blocks; 4 event(s); neardata 10426 req, 3207 rate-limited
 [watch] mainnet at block 227,619,301 (head 227,619,703, lag 402); scanned 7477, skipped 17558 blocks; 4 event(s); neardata 10841 req, 3336 rate-limited
 [watch] block 227,619,426  d8e8cbf169a3.user0.tmplr.near  DeployContract (contract-receipt)  new code AwLEfg…
+[watch] mainnet at block 227,619,572 (head 227,619,703, lag 131); scanned 7748, skipped 17558 blocks; 5 event(s); neardata 11234 req, 3459 rate-limited
+[watch] mainnet: 4858 blocks behind; skipping to head 227,624,562 (blocks 227619704–227624561 not scanned)
+[watch] mainnet stopped after 17405s; 5 event(s) reported
+stream watcher exited with code 0 after 17437s
