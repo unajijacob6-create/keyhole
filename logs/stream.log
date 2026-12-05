@@ -25,3 +25,5 @@
 [watch] block 227,579,961  locker.pionearxyz.near  DeployContract (contract-receipt)  new code 3gYHSX…
 [watch] mainnet at block 227,580,157 (head 227,580,707, lag 550); scanned 5009, skipped 10828 blocks; 6 event(s); neardata 7222 req, 2194 rate-limited
 [watch] mainnet at block 227,580,441 (head 227,580,707, lag 266); scanned 5293, skipped 10828 blocks; 6 event(s); neardata 7630 req, 2319 rate-limited
+[watch] mainnet: 4566 blocks behind; skipping to head 227,585,274 (blocks 227580708–227585273 not scanned)
+[watch] mainnet at block 227,585,279 (head 227,585,296, lag 17); scanned 5565, skipped 15394 blocks; 6 event(s); neardata 8032 req, 2445 rate-limited
