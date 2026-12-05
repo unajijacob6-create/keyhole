@@ -12,3 +12,4 @@
 [watch] mainnet at block 227,696,510 (head 227,696,524, lag 14); scanned 2737, skipped 7659 blocks; 0 event(s); neardata 4001 req, 1249 rate-limited
 [watch] block 227,696,728  vault.house.maskwars.near  DeployContract (transaction)  new code GBcgJ4…
 [watch] mainnet at block 227,696,779 (head 227,696,824, lag 45); scanned 3006, skipped 7659 blocks; 1 event(s); neardata 4398 req, 1376 rate-limited
+[watch] mainnet at block 227,697,063 (head 227,697,982, lag 919); scanned 3290, skipped 7659 blocks; 1 event(s); neardata 4812 req, 1505 rate-limited
