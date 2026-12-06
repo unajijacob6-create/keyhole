@@ -6,3 +6,4 @@
 [watch] mainnet at block 227,871,468 (head 227,874,389, lag 2921); scanned 1102, skipped 0 blocks; 1 event(s); neardata 1605 req, 492 rate-limited
 [watch] mainnet at block 227,871,753 (head 227,874,389, lag 2636); scanned 1387, skipped 0 blocks; 1 event(s); neardata 2016 req, 617 rate-limited
 [watch] block 227,871,851  0cab976b38e2.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,872,030 (head 227,874,389, lag 2359); scanned 1664, skipped 0 blocks; 2 event(s); neardata 2421 req, 746 rate-limited
