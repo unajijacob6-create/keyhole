@@ -1,1 +1,3 @@
 [poll] testnet: watching 2 account(s) every 60s
+[poll] vault.keyhole.testnet: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":280947722}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
+[poll] registry.keyhole.testnet: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":280947722}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
