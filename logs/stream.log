@@ -25,3 +25,5 @@
 [watch] mainnet at block 227,857,798 (head 227,858,485, lag 687); scanned 5289, skipped 12518 blocks; 2 event(s); neardata 7662 req, 2346 rate-limited
 [watch] block 227,857,866  intearbots.near  DeployContract (transaction)  new code CDQvMA…
 [watch] mainnet at block 227,858,078 (head 227,858,485, lag 407); scanned 5569, skipped 12518 blocks; 3 event(s); neardata 8062 req, 2465 rate-limited
+[watch] mainnet at block 227,858,379 (head 227,858,485, lag 106); scanned 5870, skipped 12518 blocks; 3 event(s); neardata 8467 req, 2569 rate-limited
+[watch] mainnet: 4038 blocks behind; skipping to head 227,862,524 (blocks 227858486–227862523 not scanned)
