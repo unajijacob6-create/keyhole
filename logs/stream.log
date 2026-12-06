@@ -19,3 +19,5 @@
 [watch] mainnet: 3417 blocks behind; skipping to head 227,794,433 (blocks 227791016–227794432 not scanned)
 [watch] mainnet at block 227,794,439 (head 227,794,455, lag 16); scanned 4199, skipped 11897 blocks; 0 event(s); neardata 6045 req, 1823 rate-limited
 [watch] mainnet at block 227,794,709 (head 227,794,887, lag 178); scanned 4469, skipped 11897 blocks; 0 event(s); neardata 6443 req, 1949 rate-limited
+[watch] mainnet at block 227,794,991 (head 227,796,174, lag 1183); scanned 4751, skipped 11897 blocks; 0 event(s); neardata 6855 req, 2078 rate-limited
+[watch] block 227,795,144  stake-tayc.near  DeployContract (transaction)  new code J34Q5D…
