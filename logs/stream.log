@@ -13,3 +13,4 @@
 [watch] mainnet at block 227,873,149 (head 227,874,389, lag 1240); scanned 2783, skipped 0 blocks; 2 event(s); neardata 4041 req, 1247 rate-limited
 [watch] block 227,873,239  rust-5.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,873,419 (head 227,874,389, lag 970); scanned 3053, skipped 0 blocks; 3 event(s); neardata 4444 req, 1379 rate-limited
+[watch] mainnet at block 227,873,704 (head 227,874,389, lag 685); scanned 3338, skipped 0 blocks; 3 event(s); neardata 4853 req, 1504 rate-limited
