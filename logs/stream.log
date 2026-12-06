@@ -4,3 +4,5 @@
 [watch] mainnet at block 227,871,187 (head 227,871,420, lag 233); scanned 821, skipped 0 blocks; 0 event(s); neardata 1195 req, 363 rate-limited
 [watch] block 227,871,347  bearervault.near  DeployContract (transaction)  new code PEsHBV…
 [watch] mainnet at block 227,871,468 (head 227,874,389, lag 2921); scanned 1102, skipped 0 blocks; 1 event(s); neardata 1605 req, 492 rate-limited
+[watch] mainnet at block 227,871,753 (head 227,874,389, lag 2636); scanned 1387, skipped 0 blocks; 1 event(s); neardata 2016 req, 617 rate-limited
+[watch] block 227,871,851  0cab976b38e2.user0.tmplr.near  UseGlobalContract (contract-receipt)
