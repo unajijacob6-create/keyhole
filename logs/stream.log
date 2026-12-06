@@ -10,3 +10,4 @@
 [watch] block 227,814,953  rhea000004.ma.private-mainnet.ref-dev-team.near  UseGlobalContract (contract-receipt)
 [watch] block 227,815,031  nextfi.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 227,815,199 (head 227,816,379, lag 1180); scanned 1944, skipped 4014 blocks; 2 event(s); neardata 2822 req, 863 rate-limited
+[watch] mainnet at block 227,815,482 (head 227,816,379, lag 897); scanned 2227, skipped 4014 blocks; 2 event(s); neardata 3235 req, 993 rate-limited
