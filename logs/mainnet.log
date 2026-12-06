@@ -1,1 +1,2 @@
 [poll] mainnet: watching 24 account(s) every 120s
+[poll] token.sweat: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":227847619}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
