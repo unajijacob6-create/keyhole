@@ -14,3 +14,4 @@
 [watch] mainnet block 228028070: HTTP 429; retry in 4s
 [watch] block 228,028,124  7ylsbvwwoaflsqubxu4mftgqjmekfq7m88p9urupohg9.deposit.aurora  DeployContract (contract-receipt)  new code CffB7Y…
 [watch] mainnet at block 228,028,257 (head 228,028,328, lag 71); scanned 1939, skipped 4440 blocks; 1 event(s); neardata 2814 req, 860 rate-limited
+[watch] mainnet at block 228,028,537 (head 228,029,492, lag 955); scanned 2219, skipped 4440 blocks; 1 event(s); neardata 3221 req, 985 rate-limited
