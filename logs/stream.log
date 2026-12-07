@@ -1,3 +1,4 @@
 [watch] mainnet from block 227,900,664; watching (none); network-wide deploy feed on
 [watch] mainnet at block 227,900,930 (head 227,901,686, lag 756); scanned 266, skipped 0 blocks; 0 event(s); neardata 393 req, 116 rate-limited
 [watch] mainnet at block 227,901,196 (head 227,901,686, lag 490); scanned 532, skipped 0 blocks; 0 event(s); neardata 794 req, 250 rate-limited
+[watch] mainnet at block 227,901,472 (head 227,901,686, lag 214); scanned 808, skipped 0 blocks; 0 event(s); neardata 1194 req, 374 rate-limited
