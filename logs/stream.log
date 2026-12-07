@@ -21,3 +21,4 @@
 [watch] mainnet: 4061 blocks behind; skipping to head 227,920,128 (blocks 227916067–227920127 not scanned)
 [watch] mainnet at block 227,920,129 (head 227,920,146, lag 17); scanned 5236, skipped 14229 blocks; 0 event(s); neardata 7637 req, 2382 rate-limited
 [watch] block 227,920,343  8bc1872e32b8de062cfa285237be1ef20ceae6c2f13586d98d9b65ee5b9411a8  DeployContract (transaction)  new code Hu19eQ…
+[watch] mainnet at block 227,920,420 (head 227,920,459, lag 39); scanned 5527, skipped 14229 blocks; 1 event(s); neardata 8040 req, 2492 rate-limited
