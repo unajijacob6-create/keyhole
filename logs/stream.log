@@ -1,2 +1,3 @@
 [watch] mainnet from block 227,930,531; watching (none); network-wide deploy feed on
 [watch] block 227,930,643  a2da973720e1.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 227,930,829 (head 227,931,230, lag 401); scanned 298, skipped 0 blocks; 1 event(s); neardata 414 req, 105 rate-limited
