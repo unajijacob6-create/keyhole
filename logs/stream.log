@@ -1,3 +1,4 @@
 [watch] mainnet from block 228,021,878; watching (none); network-wide deploy feed on
 [watch] mainnet: head refresh failed (HTTP 429); keeping 228021893
 [watch] mainnet at block 228,022,148 (head 228,022,303, lag 155); scanned 270, skipped 0 blocks; 0 event(s); neardata 398 req, 118 rate-limited
+[watch] mainnet at block 228,022,433 (head 228,023,474, lag 1041); scanned 555, skipped 0 blocks; 0 event(s); neardata 808 req, 243 rate-limited
