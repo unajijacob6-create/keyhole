@@ -7,3 +7,5 @@
 [watch] mainnet at block 227,993,490 (head 227,995,784, lag 2294); scanned 1680, skipped 0 blocks; 0 event(s); neardata 2413 req, 722 rate-limited
 [watch] mainnet at block 227,993,778 (head 227,995,784, lag 2006); scanned 1968, skipped 0 blocks; 0 event(s); neardata 2819 req, 840 rate-limited
 [watch] mainnet at block 227,994,061 (head 227,995,784, lag 1723); scanned 2251, skipped 0 blocks; 0 event(s); neardata 3227 req, 965 rate-limited
+[watch] mainnet at block 227,994,347 (head 227,995,784, lag 1437); scanned 2537, skipped 0 blocks; 0 event(s); neardata 3640 req, 1092 rate-limited
+[watch] block 227,994,407  qcat.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
