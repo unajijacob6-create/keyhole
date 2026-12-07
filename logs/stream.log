@@ -1,1 +1,4 @@
 [watch] mainnet from block 227,961,185; watching (none); network-wide deploy feed on
+[watch] mainnet at block 227,961,456 (head 227,961,757, lag 301); scanned 271, skipped 0 blocks; 0 event(s); neardata 401 req, 121 rate-limited
+[watch] block 227,961,631  whatsqt.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 227,961,707  whatsqt.bulkpayment.near  UseGlobalContract (contract-receipt)
