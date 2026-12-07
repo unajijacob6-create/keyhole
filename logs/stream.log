@@ -28,3 +28,4 @@
 [watch] mainnet at block 228,007,178 (head 228,008,459, lag 1281); scanned 4476, skipped 10892 blocks; 10 event(s); neardata 6447 req, 1953 rate-limited
 [watch] block 228,007,223  dip.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,007,473 (head 228,008,459, lag 986); scanned 4771, skipped 10892 blocks; 11 event(s); neardata 6851 req, 2062 rate-limited
+[watch] mainnet at block 228,007,741 (head 228,008,459, lag 718); scanned 5039, skipped 10892 blocks; 11 event(s); neardata 7252 req, 2195 rate-limited
