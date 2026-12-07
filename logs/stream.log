@@ -3,3 +3,4 @@
 [watch] mainnet at block 227,930,829 (head 227,931,230, lag 401); scanned 298, skipped 0 blocks; 1 event(s); neardata 414 req, 105 rate-limited
 [watch] mainnet at block 227,931,104 (head 227,931,230, lag 126); scanned 573, skipped 0 blocks; 1 event(s); neardata 817 req, 234 rate-limited
 [watch] block 227,931,302  c1f90fb2715a868c372e472fa3a1135e119410eb1f5c5f7b22ccc4e613eb51ab  DeployContract (transaction)  new code DHP3HJ…
+[watch] mainnet at block 227,931,381 (head 227,933,123, lag 1742); scanned 850, skipped 0 blocks; 2 event(s); neardata 1210 req, 348 rate-limited
