@@ -2,3 +2,7 @@
 [watch] mainnet: head refresh failed (HTTP 429); keeping 228021893
 [watch] mainnet at block 228,022,148 (head 228,022,303, lag 155); scanned 270, skipped 0 blocks; 0 event(s); neardata 398 req, 118 rate-limited
 [watch] mainnet at block 228,022,433 (head 228,023,474, lag 1041); scanned 555, skipped 0 blocks; 0 event(s); neardata 808 req, 243 rate-limited
+[watch] mainnet at block 228,022,702 (head 228,023,474, lag 772); scanned 824, skipped 0 blocks; 0 event(s); neardata 1209 req, 374 rate-limited
+[watch] mainnet block 228022803: HTTP 429; retry in 4s
+[watch] mainnet block 228022804: HTTP 429; retry in 4s
+[watch] mainnet block 228022805: HTTP 429; retry in 4s
