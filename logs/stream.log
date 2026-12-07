@@ -36,3 +36,4 @@
 [watch] mainnet at block 228,013,737 (head 228,013,787, lag 50); scanned 6157, skipped 15770 blocks; 11 event(s); neardata 8867 req, 2688 rate-limited
 [watch] block 228,013,811  40d1aa7015a1.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,014,018 (head 228,015,031, lag 1013); scanned 6438, skipped 15770 blocks; 12 event(s); neardata 9279 req, 2817 rate-limited
+[watch] mainnet at block 228,014,291 (head 228,015,031, lag 740); scanned 6711, skipped 15770 blocks; 12 event(s); neardata 9674 req, 2939 rate-limited
