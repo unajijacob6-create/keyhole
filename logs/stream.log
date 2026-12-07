@@ -7,3 +7,5 @@
 [watch] mainnet block 228022804: HTTP 429; retry in 4s
 [watch] mainnet block 228022805: HTTP 429; retry in 4s
 [watch] mainnet at block 228,022,977 (head 228,023,474, lag 497); scanned 1099, skipped 0 blocks; 0 event(s); neardata 1606 req, 496 rate-limited
+[watch] mainnet at block 228,023,266 (head 228,023,474, lag 208); scanned 1388, skipped 0 blocks; 0 event(s); neardata 2020 req, 622 rate-limited
+[watch] mainnet: 4440 blocks behind; skipping to head 228,027,915 (blocks 228023475–228027914 not scanned)
