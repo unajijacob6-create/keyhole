@@ -23,3 +23,6 @@
 [watch] mainnet at block 227,886,537 (head 227,887,432, lag 895); scanned 4989, skipped 11182 blocks; 3 event(s); neardata 7268 req, 2261 rate-limited
 [watch] mainnet at block 227,886,813 (head 227,887,432, lag 619); scanned 5265, skipped 11182 blocks; 3 event(s); neardata 7665 req, 2383 rate-limited
 [watch] mainnet at block 227,887,101 (head 227,887,432, lag 331); scanned 5553, skipped 11182 blocks; 3 event(s); neardata 8080 req, 2510 rate-limited
+[watch] mainnet at block 227,887,371 (head 227,887,432, lag 61); scanned 5823, skipped 11182 blocks; 3 event(s); neardata 8472 req, 2631 rate-limited
+[watch] block 227,887,432  steve.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet: 5277 blocks behind; skipping to head 227,892,710 (blocks 227887433–227892709 not scanned)
