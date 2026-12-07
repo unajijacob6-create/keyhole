@@ -24,3 +24,6 @@
 [watch] block 228,006,934  dump.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] block 228,007,007  ape.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] block 228,007,083  crab.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] block 228,007,160  coin-3.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,007,178 (head 228,008,459, lag 1281); scanned 4476, skipped 10892 blocks; 10 event(s); neardata 6447 req, 1953 rate-limited
+[watch] block 228,007,223  dip.nearlytrade.near  UseGlobalContract (contract-receipt)
