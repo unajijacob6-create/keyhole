@@ -9,3 +9,7 @@
 [watch] mainnet at block 228,142,920 (head 228,143,854, lag 934); scanned 1686, skipped 0 blocks; 2 event(s); neardata 2439 req, 741 rate-limited
 [watch] mainnet at block 228,143,204 (head 228,143,854, lag 650); scanned 1970, skipped 0 blocks; 2 event(s); neardata 2852 req, 870 rate-limited
 [watch] mainnet at block 228,143,480 (head 228,143,854, lag 374); scanned 2246, skipped 0 blocks; 2 event(s); neardata 3249 req, 991 rate-limited
+[watch] mainnet at block 228,143,770 (head 228,143,854, lag 84); scanned 2536, skipped 0 blocks; 2 event(s); neardata 3658 req, 1110 rate-limited
+[watch] mainnet: 6849 blocks behind; skipping to head 228,150,704 (blocks 228143855–228150703 not scanned)
+[watch] block 228,150,763  smxf1v83r92.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,150,813  smxf1v83r92.bulkpayment.near  UseGlobalContract (contract-receipt)
