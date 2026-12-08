@@ -33,3 +33,5 @@
 [watch] mainnet at block 228,074,759 (head 228,075,256, lag 497); scanned 6929, skipped 15966 blocks; 2 event(s); neardata 10059 req, 3096 rate-limited
 [watch] mainnet at block 228,075,036 (head 228,075,256, lag 220); scanned 7206, skipped 15966 blocks; 2 event(s); neardata 10455 req, 3215 rate-limited
 [watch] mainnet: 4337 blocks behind; skipping to head 228,079,594 (blocks 228075257–228079593 not scanned)
+[watch] mainnet at block 228,079,636 (head 228,079,693, lag 57); scanned 7469, skipped 20303 blocks; 2 event(s); neardata 10850 req, 3342 rate-limited
+[watch] block 228,079,852  sectest1421.sputnik-dao.near  UseGlobalContract (contract-receipt)
