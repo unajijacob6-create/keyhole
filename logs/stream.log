@@ -1,3 +1,5 @@
 [watch] mainnet from block 228,111,434; watching (none); network-wide deploy feed on
 [watch] mainnet block 228111450: HTTP 429; retry in 4s
 [watch] block 228,111,517  float-003.kavipay.near  DeployContract (transaction)  new code DvaDSE…
+[watch] mainnet at block 228,111,708 (head 228,111,766, lag 58); scanned 274, skipped 0 blocks; 1 event(s); neardata 402 req, 119 rate-limited
+[watch] block 228,111,973  spi.nearlytrade.near  UseGlobalContract (contract-receipt)
