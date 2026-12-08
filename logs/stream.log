@@ -40,3 +40,4 @@
 [watch] mainnet: 3506 blocks behind; skipping to head 228,137,575 (blocks 228134069–228137574 not scanned)
 [watch] block 228,137,600  bmxex8rxj567.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,137,736 (head 228,137,976, lag 240); scanned 8362, skipped 17940 blocks; 9 event(s); neardata 11505 req, 3106 rate-limited
+[watch] mainnet at block 228,138,004 (head 228,139,149, lag 1145); scanned 8630, skipped 17940 blocks; 9 event(s); neardata 11890 req, 3222 rate-limited
