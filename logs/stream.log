@@ -5,3 +5,7 @@
 [watch] block 228,111,973  spi.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,111,994 (head 228,112,664, lag 670); scanned 560, skipped 0 blocks; 2 event(s); neardata 812 req, 241 rate-limited
 [watch] mainnet at block 228,112,320 (head 228,112,664, lag 344); scanned 886, skipped 0 blocks; 2 event(s); neardata 1250 req, 353 rate-limited
+[watch] mainnet at block 228,112,587 (head 228,112,664, lag 77); scanned 1153, skipped 0 blocks; 2 event(s); neardata 1645 req, 482 rate-limited
+[watch] block 228,112,659  llama.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
+[watch] mainnet: 3117 blocks behind; skipping to head 228,115,782 (blocks 228112665–228115781 not scanned)
+[watch] block 228,115,902  3a3946fa328cd732.trade.unrlzd.near  UseGlobalContract (contract-receipt)
