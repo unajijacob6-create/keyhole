@@ -37,3 +37,11 @@
 [watch] block 228,089,339  drnmxegci8t535.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,089,392  drnmxegd5se379.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,089,443  drnmxegdsmy499.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,089,496  drnmxegefva374.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,089,507 (head 228,089,761, lag 254); scanned 3056, skipped 4797 blocks; 27 event(s); neardata 4451 req, 1379 rate-limited
+[watch] block 228,089,550  drnmxegf3fi64.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,089,602  drnmxegfqxh959.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,089,653  drnmxegge9c717.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,089,702  drnmxegh09u628.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,089,761  88a11e2403244b048c8d129af29bb789e81609efe097138b37ab9bda0e9b2260  DeployGlobalContract (transaction)  new code 8pkYot…
+[watch] mainnet: 4287 blocks behind; skipping to head 228,094,049 (blocks 228089762–228094048 not scanned)
