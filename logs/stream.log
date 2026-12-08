@@ -25,3 +25,5 @@
 [watch] block 228,156,187  fmxf3sedv676.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,156,442 (head 228,157,223, lag 781); scanned 4472, skipped 10736 blocks; 7 event(s); neardata 6479 req, 1985 rate-limited
 [watch] mainnet at block 228,156,733 (head 228,157,223, lag 490); scanned 4763, skipped 10736 blocks; 7 event(s); neardata 6888 req, 2103 rate-limited
+[watch] mainnet at block 228,157,006 (head 228,157,223, lag 217); scanned 5036, skipped 10736 blocks; 7 event(s); neardata 7288 req, 2231 rate-limited
+[watch] mainnet: 3037 blocks behind; skipping to head 228,160,261 (blocks 228157224–228160260 not scanned)
