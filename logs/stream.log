@@ -23,3 +23,4 @@
 [watch] block 228,156,139  fmxf3sedv676.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,156,177 (head 228,156,377, lag 200); scanned 4207, skipped 10736 blocks; 6 event(s); neardata 6086 req, 1859 rate-limited
 [watch] block 228,156,187  fmxf3sedv676.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,156,442 (head 228,157,223, lag 781); scanned 4472, skipped 10736 blocks; 7 event(s); neardata 6479 req, 1985 rate-limited
