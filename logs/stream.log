@@ -13,3 +13,5 @@
 [watch] mainnet at block 228,116,254 (head 228,117,282, lag 1028); scanned 1703, skipped 3117 blocks; 4 event(s); neardata 2443 req, 725 rate-limited
 [watch] block 228,116,348  c557eec2f6bca036.trade.unrlzd.near  UseGlobalContract (contract-receipt)
 [watch] block 228,116,381  scheduled.divindi.near  DeployContract (transaction)  new code GpSQE6…
+[watch] mainnet at block 228,116,529 (head 228,117,282, lag 753); scanned 1978, skipped 3117 blocks; 6 event(s); neardata 2847 req, 854 rate-limited
+[watch] block 228,116,646  d2cf597d6b58c3ed.trade.unrlzd.near  UseGlobalContract (contract-receipt)
