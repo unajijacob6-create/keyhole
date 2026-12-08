@@ -1,3 +1,6 @@
 [watch] mainnet from block 228,141,234; watching (none); network-wide deploy feed on
 [watch] mainnet at block 228,141,524 (head 228,141,956, lag 432); scanned 290, skipped 0 blocks; 0 event(s); neardata 406 req, 105 rate-limited
 [watch] mainnet at block 228,141,797 (head 228,141,956, lag 159); scanned 563, skipped 0 blocks; 0 event(s); neardata 808 req, 234 rate-limited
+[watch] mainnet at block 228,142,075 (head 228,143,854, lag 1779); scanned 841, skipped 0 blocks; 0 event(s); neardata 1219 req, 367 rate-limited
+[watch] block 228,142,262  directory.0xrayai.near  DeployContract (transaction)  new code FYWfNC…
+[watch] block 228,142,278  registry.0xrayai.near  DeployContract (transaction)  new code 7hrPkh…
