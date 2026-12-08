@@ -10,3 +10,6 @@
 [watch] mainnet: 3117 blocks behind; skipping to head 228,115,782 (blocks 228112665–228115781 not scanned)
 [watch] block 228,115,902  3a3946fa328cd732.trade.unrlzd.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,115,968 (head 228,116,186, lag 218); scanned 1417, skipped 3117 blocks; 4 event(s); neardata 2032 req, 600 rate-limited
+[watch] mainnet at block 228,116,254 (head 228,117,282, lag 1028); scanned 1703, skipped 3117 blocks; 4 event(s); neardata 2443 req, 725 rate-limited
+[watch] block 228,116,348  c557eec2f6bca036.trade.unrlzd.near  UseGlobalContract (contract-receipt)
+[watch] block 228,116,381  scheduled.divindi.near  DeployContract (transaction)  new code GpSQE6…
