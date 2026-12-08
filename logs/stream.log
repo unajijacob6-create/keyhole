@@ -39,3 +39,6 @@
 [watch] mainnet block 228046687: HTTP 429; retry in 4s
 [watch] mainnet at block 228,046,885 (head 228,047,870, lag 985); scanned 7200, skipped 17807 blocks; 1 event(s); neardata 10448 req, 3219 rate-limited
 [watch] mainnet at block 228,047,161 (head 228,047,870, lag 709); scanned 7476, skipped 17807 blocks; 1 event(s); neardata 10846 req, 3341 rate-limited
+[watch] mainnet at block 228,047,446 (head 228,047,870, lag 424); scanned 7761, skipped 17807 blocks; 1 event(s); neardata 11259 req, 3469 rate-limited
+[watch] mainnet stopped after 17409s; 1 event(s) reported
+stream watcher exited with code 0 after 17446s
