@@ -68,3 +68,7 @@
 [watch] mainnet: 3250 blocks behind; skipping to head 228,107,458 (blocks 228104208–228107457 not scanned)
 [watch] mainnet at block 228,107,712 (head 228,107,888, lag 176); scanned 7195, skipped 18863 blocks; 36 event(s); neardata 10478 req, 3245 rate-limited
 [watch] mainnet at block 228,107,980 (head 228,109,153, lag 1173); scanned 7463, skipped 18863 blocks; 36 event(s); neardata 10865 req, 3364 rate-limited
+[watch] block 228,108,243  test-steal-002.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,108,260 (head 228,109,153, lag 893); scanned 7743, skipped 18863 blocks; 37 event(s); neardata 11272 req, 3491 rate-limited
+[watch] mainnet stopped after 17403s; 37 event(s) reported
+stream watcher exited with code 0 after 17450s
