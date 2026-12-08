@@ -3,3 +3,4 @@
 [watch] block 228,081,737  bridge.sodax.near  DeployContract (transaction)  new code FuzQHX…
 [watch] mainnet at block 228,081,909 (head 228,082,093, lag 184); scanned 255, skipped 0 blocks; 1 event(s); neardata 387 req, 123 rate-limited
 [watch] mainnet at block 228,082,184 (head 228,083,399, lag 1215); scanned 530, skipped 0 blocks; 1 event(s); neardata 794 req, 254 rate-limited
+[watch] mainnet at block 228,082,467 (head 228,083,399, lag 932); scanned 813, skipped 0 blocks; 1 event(s); neardata 1204 req, 381 rate-limited
