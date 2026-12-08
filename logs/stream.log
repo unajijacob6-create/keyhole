@@ -56,3 +56,7 @@
 [watch] mainnet at block 228,098,965 (head 228,099,696, lag 731); scanned 4994, skipped 12317 blocks; 33 event(s); neardata 7272 req, 2252 rate-limited
 [watch] mainnet at block 228,099,243 (head 228,099,696, lag 453); scanned 5272, skipped 12317 blocks; 33 event(s); neardata 7675 req, 2377 rate-limited
 [watch] block 228,099,317  ctnear.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,099,524 (head 228,099,696, lag 172); scanned 5553, skipped 12317 blocks; 34 event(s); neardata 8087 req, 2507 rate-limited
+[watch] block 228,099,679  treenear.v2-launchpad.justhoot.near  UseGlobalContract (contract-receipt)
+[watch] mainnet: 3296 blocks behind; skipping to head 228,102,993 (blocks 228099697–228102992 not scanned)
+[watch] block 228,103,002  test-steal-001.sputnik-dao.near  UseGlobalContract (contract-receipt)
