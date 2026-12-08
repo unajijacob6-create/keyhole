@@ -50,3 +50,5 @@
 [watch] block 228,094,450  xrhea.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,094,623 (head 228,095,239, lag 616); scanned 3885, skipped 9084 blocks; 33 event(s); neardata 5656 req, 1750 rate-limited
 [watch] mainnet at block 228,094,909 (head 228,095,239, lag 330); scanned 4171, skipped 9084 blocks; 33 event(s); neardata 6070 req, 1877 rate-limited
+[watch] mainnet at block 228,095,182 (head 228,095,239, lag 57); scanned 4444, skipped 9084 blocks; 33 event(s); neardata 6472 req, 2006 rate-limited
+[watch] mainnet: 3233 blocks behind; skipping to head 228,098,473 (blocks 228095240–228098472 not scanned)
