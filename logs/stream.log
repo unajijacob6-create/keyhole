@@ -6,3 +6,9 @@
 [watch] mainnet at block 228,082,467 (head 228,083,399, lag 932); scanned 813, skipped 0 blocks; 1 event(s); neardata 1204 req, 381 rate-limited
 [watch] mainnet at block 228,082,748 (head 228,083,399, lag 651); scanned 1094, skipped 0 blocks; 1 event(s); neardata 1610 req, 506 rate-limited
 [watch] mainnet at block 228,083,026 (head 228,083,399, lag 373); scanned 1372, skipped 0 blocks; 1 event(s); neardata 2020 req, 637 rate-limited
+[watch] mainnet at block 228,083,318 (head 228,083,399, lag 81); scanned 1664, skipped 0 blocks; 1 event(s); neardata 2431 req, 756 rate-limited
+[watch] mainnet: 4797 blocks behind; skipping to head 228,088,197 (blocks 228083400–228088196 not scanned)
+[watch] block 228,088,227  drnmxefyoru748.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,088,278  drnmxefzchz41.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,088,327  drnmxefzy4q145.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,088,373  drnmxeg0iai87.sputnik-dao.near  UseGlobalContract (contract-receipt)
