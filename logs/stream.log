@@ -46,3 +46,5 @@
 [watch] block 228,089,761  88a11e2403244b048c8d129af29bb789e81609efe097138b37ab9bda0e9b2260  DeployGlobalContract (transaction)  new code 8pkYot…
 [watch] mainnet: 4287 blocks behind; skipping to head 228,094,049 (blocks 228089762–228094048 not scanned)
 [watch] mainnet at block 228,094,066 (head 228,094,067, lag 1); scanned 3328, skipped 9084 blocks; 32 event(s); neardata 4845 req, 1498 rate-limited
+[watch] mainnet at block 228,094,351 (head 228,094,373, lag 22); scanned 3613, skipped 9084 blocks; 32 event(s); neardata 5255 req, 1622 rate-limited
+[watch] block 228,094,450  xrhea.nearlytrade.near  UseGlobalContract (contract-receipt)
