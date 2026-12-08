@@ -14,3 +14,4 @@
 [watch] block 228,150,763  smxf1v83r92.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,150,813  smxf1v83r92.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,150,883 (head 228,151,108, lag 225); scanned 2800, skipped 6849 blocks; 4 event(s); neardata 4050 req, 1234 rate-limited
+[watch] mainnet at block 228,151,172 (head 228,152,184, lag 1012); scanned 3089, skipped 6849 blocks; 4 event(s); neardata 4462 req, 1357 rate-limited
