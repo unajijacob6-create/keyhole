@@ -3,3 +3,4 @@
 [watch] mainnet at block 228,052,123 (head 228,052,305, lag 182); scanned 259, skipped 0 blocks; 0 event(s); neardata 385 req, 116 rate-limited
 [watch] mainnet at block 228,052,400 (head 228,053,549, lag 1149); scanned 536, skipped 0 blocks; 0 event(s); neardata 781 req, 235 rate-limited
 [watch] block 228,052,481  egg.dragongames.near  DeployContract (transaction)  new code 9kAY1C…
+[watch] mainnet at block 228,052,680 (head 228,053,549, lag 869); scanned 816, skipped 0 blocks; 1 event(s); neardata 1191 req, 365 rate-limited
