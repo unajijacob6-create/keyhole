@@ -41,3 +41,8 @@
 [watch] block 228,137,600  bmxex8rxj567.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,137,736 (head 228,137,976, lag 240); scanned 8362, skipped 17940 blocks; 9 event(s); neardata 11505 req, 3106 rate-limited
 [watch] mainnet at block 228,138,004 (head 228,139,149, lag 1145); scanned 8630, skipped 17940 blocks; 9 event(s); neardata 11890 req, 3222 rate-limited
+[watch] mainnet at block 228,138,285 (head 228,139,149, lag 864); scanned 8911, skipped 17940 blocks; 9 event(s); neardata 12302 req, 3353 rate-limited
+[watch] block 228,138,440  dmxexj3yjb.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,138,487  dmxexj3yjb.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] mainnet stopped after 17400s; 11 event(s) reported
+stream watcher exited with code 0 after 17455s
