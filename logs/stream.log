@@ -35,3 +35,6 @@
 [watch] block 228,195,738  fc5c923b49cd.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,195,770 (head 228,196,673, lag 903); scanned 7245, skipped 17996 blocks; 1 event(s); neardata 10464 req, 3187 rate-limited
 [watch] mainnet at block 228,196,053 (head 228,196,673, lag 620); scanned 7528, skipped 17996 blocks; 1 event(s); neardata 10869 req, 3307 rate-limited
+[watch] mainnet at block 228,196,320 (head 228,196,673, lag 353); scanned 7795, skipped 17996 blocks; 1 event(s); neardata 11264 req, 3437 rate-limited
+[watch] mainnet stopped after 17400s; 1 event(s) reported
+stream watcher exited with code 0 after 17448s
