@@ -12,3 +12,6 @@
 [watch] mainnet at block 228,268,491 (head 228,269,268, lag 777); scanned 2493, skipped 5136 blocks; 0 event(s); neardata 3617 req, 1106 rate-limited
 [watch] block 228,268,694  ae09013b89c20b2845b04a002ff2fd9dc516a3a7f1ff7c6385cc247f8055d865  DeployContract (transaction)  new code CEa4xN…
 [watch] mainnet at block 228,268,771 (head 228,269,268, lag 497); scanned 2773, skipped 5136 blocks; 1 event(s); neardata 4020 req, 1229 rate-limited
+[watch] mainnet at block 228,269,071 (head 228,269,268, lag 197); scanned 3073, skipped 5136 blocks; 1 event(s); neardata 4426 req, 1336 rate-limited
+[watch] block 228,269,198  eb8591d097e7b4e6ca84bc7e74e29c93cf44484fffe4ca5a553319bfadbb3f0d  DeployContract (transaction)  new code CEa4xN…
+[watch] mainnet: 3359 blocks behind; skipping to head 228,272,628 (blocks 228269269–228272627 not scanned)
