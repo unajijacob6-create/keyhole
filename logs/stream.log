@@ -19,3 +19,5 @@
 [watch] block 228,245,538  vgtg2.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,245,585  vgtg2.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,245,703 (head 228,245,900, lag 197); scanned 4100, skipped 10732 blocks; 3 event(s); neardata 5973 req, 1851 rate-limited
+[watch] mainnet at block 228,245,968 (head 228,247,142, lag 1174); scanned 4365, skipped 10732 blocks; 3 event(s); neardata 6371 req, 1983 rate-limited
+[watch] block 228,246,013  d94ec412e66d3942.trade.unrlzd.near  UseGlobalContract (contract-receipt)
