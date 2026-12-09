@@ -20,3 +20,4 @@
 [watch] block 228,296,616  tb393.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,296,667  tb393.bulkpayment.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,296,874 (head 228,298,591, lag 1717); scanned 3337, skipped 3485 blocks; 7 event(s); neardata 4824 req, 1468 rate-limited
+[watch] mainnet at block 228,297,161 (head 228,298,591, lag 1430); scanned 3624, skipped 3485 blocks; 7 event(s); neardata 5232 req, 1590 rate-limited
