@@ -21,3 +21,5 @@
 [watch] mainnet at block 228,273,566 (head 228,273,933, lag 367); scanned 4209, skipped 8495 blocks; 2 event(s); neardata 6041 req, 1809 rate-limited
 [watch] mainnet at block 228,273,835 (head 228,273,933, lag 98); scanned 4478, skipped 8495 blocks; 2 event(s); neardata 6442 req, 1941 rate-limited
 [watch] mainnet: 3329 blocks behind; skipping to head 228,277,263 (blocks 228273934–228277262 not scanned)
+[watch] block 228,277,420  77fd6e4332aab6ff.trade.unrlzd.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,277,443 (head 228,277,546, lag 103); scanned 4757, skipped 11824 blocks; 3 event(s); neardata 6850 req, 2066 rate-limited
