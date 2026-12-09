@@ -37,3 +37,12 @@
 [watch] mainnet at block 228,314,081 (head 228,314,163, lag 82); scanned 6702, skipped 17327 blocks; 8 event(s); neardata 9685 req, 2956 rate-limited
 [watch] block 228,314,325  c8150be583156669d99ee5dd740ee7d7675635627a2fefab5608228b408ce2a9  DeployContract (transaction)  new code 2qzFNV…
 [watch] mainnet at block 228,314,360 (head 228,314,497, lag 137); scanned 6981, skipped 17327 blocks; 9 event(s); neardata 10088 req, 3079 rate-limited
+[watch] mainnet at block 228,314,635 (head 228,315,763, lag 1128); scanned 7256, skipped 17327 blocks; 9 event(s); neardata 10494 req, 3209 rate-limited
+[watch] mainnet block 228314690: HTTP 429; retry in 4s
+[watch] mainnet block 228314692: HTTP 429; retry in 4s
+[watch] mainnet block 228314703: HTTP 429; retry in 4s
+[watch] mainnet block 228314703: HTTP 429; retry in 8s
+[watch] mainnet block 228314703: HTTP 429; retry in 16s
+[watch] mainnet block 228314703: HTTP 429; retry in 32s
+[watch] mainnet block 228314703: HTTP 429; retry in 60s
+[watch] mainnet block 228314703: HTTP 429; retry in 60s
