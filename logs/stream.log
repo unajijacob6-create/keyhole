@@ -29,3 +29,4 @@
 [watch] mainnet at block 228,252,033 (head 228,252,269, lag 236); scanned 5741, skipped 15421 blocks; 4 event(s); neardata 8365 req, 2598 rate-limited
 [watch] mainnet at block 228,252,318 (head 228,253,479, lag 1161); scanned 6026, skipped 15421 blocks; 4 event(s); neardata 8773 req, 2719 rate-limited
 [watch] block 228,252,419  nekomarket.near  DeployContract (transaction)  new code 5qNrMQ…
+[watch] mainnet at block 228,252,585 (head 228,253,479, lag 894); scanned 6293, skipped 15421 blocks; 5 event(s); neardata 9171 req, 2850 rate-limited
