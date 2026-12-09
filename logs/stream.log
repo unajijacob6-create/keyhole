@@ -2,3 +2,4 @@
 [watch] mainnet at block 228,201,064 (head 228,201,594, lag 530); scanned 278, skipped 0 blocks; 0 event(s); neardata 402 req, 113 rate-limited
 [watch] block 228,201,172  5a8e0449b3b4.user0.tmplr.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,201,334 (head 228,201,594, lag 260); scanned 548, skipped 0 blocks; 1 event(s); neardata 798 req, 239 rate-limited
+[watch] mainnet at block 228,201,619 (head 228,203,884, lag 2265); scanned 833, skipped 0 blocks; 1 event(s); neardata 1209 req, 363 rate-limited
