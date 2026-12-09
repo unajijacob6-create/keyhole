@@ -5,3 +5,5 @@
 [watch] mainnet at block 228,290,594 (head 228,291,356, lag 762); scanned 542, skipped 0 blocks; 1 event(s); neardata 798 req, 245 rate-limited
 [watch] mainnet at block 228,290,876 (head 228,291,356, lag 480); scanned 824, skipped 0 blocks; 1 event(s); neardata 1209 req, 374 rate-limited
 [watch] block 228,291,119  outlayer.near  DeployContract (contract-receipt)  new code 2pEDSK…
+[watch] mainnet at block 228,291,151 (head 228,291,356, lag 205); scanned 1099, skipped 0 blocks; 2 event(s); neardata 1611 req, 500 rate-limited
+[watch] mainnet: 3485 blocks behind; skipping to head 228,294,842 (blocks 228291357–228294841 not scanned)
