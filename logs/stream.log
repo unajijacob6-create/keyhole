@@ -9,3 +9,5 @@
 [watch] mainnet: 3485 blocks behind; skipping to head 228,294,842 (blocks 228291357–228294841 not scanned)
 [watch] mainnet at block 228,294,911 (head 228,294,924, lag 13); scanned 1374, skipped 3485 blocks; 2 event(s); neardata 2011 req, 621 rate-limited
 [watch] mainnet at block 228,295,207 (head 228,295,900, lag 693); scanned 1670, skipped 3485 blocks; 2 event(s); neardata 2415 req, 727 rate-limited
+[watch] mainnet at block 228,295,477 (head 228,295,900, lag 423); scanned 1940, skipped 3485 blocks; 2 event(s); neardata 2805 req, 848 rate-limited
+[watch] block 228,295,647  agentdir.near  DeployContract (transaction)  new code 8acndr…
