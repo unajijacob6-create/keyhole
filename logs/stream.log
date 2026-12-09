@@ -15,3 +15,7 @@
 [watch] block 228,295,846  0xscout.near  DeployContract (transaction)  new code 51UjE2…
 [watch] mainnet at block 228,296,049 (head 228,298,591, lag 2542); scanned 2512, skipped 3485 blocks; 4 event(s); neardata 3619 req, 1089 rate-limited
 [watch] mainnet at block 228,296,326 (head 228,298,591, lag 2265); scanned 2789, skipped 3485 blocks; 4 event(s); neardata 4021 req, 1213 rate-limited
+[watch] mainnet at block 228,296,608 (head 228,298,591, lag 1983); scanned 3071, skipped 3485 blocks; 4 event(s); neardata 4425 req, 1336 rate-limited
+[watch] block 228,296,608  agentdir.near  DeployContract (transaction)  new code FKJKKj…
+[watch] block 228,296,616  tb393.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,296,667  tb393.bulkpayment.near  UseGlobalContract (contract-receipt)
