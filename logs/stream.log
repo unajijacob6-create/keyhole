@@ -31,3 +31,4 @@
 [watch] mainnet at block 228,308,668 (head 228,309,769, lag 1101); scanned 5580, skipped 13036 blocks; 7 event(s); neardata 8071 req, 2466 rate-limited
 [watch] block 228,308,723  qbt.nearlytrade.near  UseGlobalContract (contract-receipt)
 [watch] mainnet at block 228,308,956 (head 228,309,769, lag 813); scanned 5868, skipped 13036 blocks; 8 event(s); neardata 8485 req, 2593 rate-limited
+[watch] mainnet at block 228,309,231 (head 228,309,769, lag 538); scanned 6143, skipped 13036 blocks; 8 event(s); neardata 8887 req, 2719 rate-limited
