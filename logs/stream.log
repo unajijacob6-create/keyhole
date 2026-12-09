@@ -18,3 +18,4 @@
 [watch] mainnet: 4618 blocks behind; skipping to head 228,245,479 (blocks 228240861–228245478 not scanned)
 [watch] block 228,245,538  vgtg2.sputnik-dao.near  UseGlobalContract (contract-receipt)
 [watch] block 228,245,585  vgtg2.bulkpayment.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,245,703 (head 228,245,900, lag 197); scanned 4100, skipped 10732 blocks; 3 event(s); neardata 5973 req, 1851 rate-limited
