@@ -1,80 +1,10 @@
-[watch] mainnet at block 228,294,911 (head 228,294,924, lag 13); scanned 1374, skipped 3485 blocks; 2 event(s); neardata 2011 req, 621 rate-limited
-[watch] mainnet at block 228,295,207 (head 228,295,900, lag 693); scanned 1670, skipped 3485 blocks; 2 event(s); neardata 2415 req, 727 rate-limited
-[watch] mainnet at block 228,295,477 (head 228,295,900, lag 423); scanned 1940, skipped 3485 blocks; 2 event(s); neardata 2805 req, 848 rate-limited
-[watch] block 228,295,647  agentdir.near  DeployContract (transaction)  new code 8acndr…
-[watch] mainnet at block 228,295,760 (head 228,295,900, lag 140); scanned 2223, skipped 3485 blocks; 3 event(s); neardata 3210 req, 970 rate-limited
-[watch] block 228,295,846  0xscout.near  DeployContract (transaction)  new code 51UjE2…
-[watch] mainnet at block 228,296,049 (head 228,298,591, lag 2542); scanned 2512, skipped 3485 blocks; 4 event(s); neardata 3619 req, 1089 rate-limited
-[watch] mainnet at block 228,296,326 (head 228,298,591, lag 2265); scanned 2789, skipped 3485 blocks; 4 event(s); neardata 4021 req, 1213 rate-limited
-[watch] mainnet at block 228,296,608 (head 228,298,591, lag 1983); scanned 3071, skipped 3485 blocks; 4 event(s); neardata 4425 req, 1336 rate-limited
-[watch] block 228,296,608  agentdir.near  DeployContract (transaction)  new code FKJKKj…
-[watch] block 228,296,616  tb393.sputnik-dao.near  UseGlobalContract (contract-receipt)
-[watch] block 228,296,667  tb393.bulkpayment.near  UseGlobalContract (contract-receipt)
-[watch] mainnet at block 228,296,874 (head 228,298,591, lag 1717); scanned 3337, skipped 3485 blocks; 7 event(s); neardata 4824 req, 1468 rate-limited
-[watch] mainnet at block 228,297,161 (head 228,298,591, lag 1430); scanned 3624, skipped 3485 blocks; 7 event(s); neardata 5232 req, 1590 rate-limited
-[watch] mainnet at block 228,297,451 (head 228,298,591, lag 1140); scanned 3914, skipped 3485 blocks; 7 event(s); neardata 5637 req, 1704 rate-limited
-[watch] mainnet at block 228,297,729 (head 228,298,591, lag 862); scanned 4192, skipped 3485 blocks; 7 event(s); neardata 6044 req, 1834 rate-limited
-[watch] mainnet at block 228,298,020 (head 228,298,591, lag 571); scanned 4483, skipped 3485 blocks; 7 event(s); neardata 6459 req, 1958 rate-limited
-[watch] mainnet at block 228,298,293 (head 228,298,591, lag 298); scanned 4756, skipped 3485 blocks; 7 event(s); neardata 6863 req, 2089 rate-limited
-[watch] mainnet at block 228,298,578 (head 228,298,591, lag 13); scanned 5041, skipped 3485 blocks; 7 event(s); neardata 7272 req, 2212 rate-limited
-[watch] mainnet: 9551 blocks behind; skipping to head 228,308,143 (blocks 228298592–228308142 not scanned)
-[watch] mainnet at block 228,308,385 (head 228,308,566, lag 181); scanned 5297, skipped 13036 blocks; 7 event(s); neardata 7660 req, 2340 rate-limited
-[watch] mainnet at block 228,308,668 (head 228,309,769, lag 1101); scanned 5580, skipped 13036 blocks; 7 event(s); neardata 8071 req, 2466 rate-limited
-[watch] block 228,308,723  qbt.nearlytrade.near  UseGlobalContract (contract-receipt)
-[watch] mainnet at block 228,308,956 (head 228,309,769, lag 813); scanned 5868, skipped 13036 blocks; 8 event(s); neardata 8485 req, 2593 rate-limited
-[watch] mainnet at block 228,309,231 (head 228,309,769, lag 538); scanned 6143, skipped 13036 blocks; 8 event(s); neardata 8887 req, 2719 rate-limited
-[watch] mainnet at block 228,309,503 (head 228,309,769, lag 266); scanned 6415, skipped 13036 blocks; 8 event(s); neardata 9282 req, 2842 rate-limited
-[watch] mainnet: 4291 blocks behind; skipping to head 228,314,061 (blocks 228309770–228314060 not scanned)
-[watch] mainnet at block 228,314,081 (head 228,314,163, lag 82); scanned 6702, skipped 17327 blocks; 8 event(s); neardata 9685 req, 2956 rate-limited
-[watch] block 228,314,325  c8150be583156669d99ee5dd740ee7d7675635627a2fefab5608228b408ce2a9  DeployContract (transaction)  new code 2qzFNV…
-[watch] mainnet at block 228,314,360 (head 228,314,497, lag 137); scanned 6981, skipped 17327 blocks; 9 event(s); neardata 10088 req, 3079 rate-limited
-[watch] mainnet at block 228,314,635 (head 228,315,763, lag 1128); scanned 7256, skipped 17327 blocks; 9 event(s); neardata 10494 req, 3209 rate-limited
-[watch] mainnet block 228314690: HTTP 429; retry in 4s
-[watch] mainnet block 228314692: HTTP 429; retry in 4s
-[watch] mainnet block 228314703: HTTP 429; retry in 4s
-[watch] mainnet block 228314703: HTTP 429; retry in 8s
-[watch] mainnet block 228314703: HTTP 429; retry in 16s
-[watch] mainnet block 228314703: HTTP 429; retry in 32s
-[watch] mainnet block 228314703: HTTP 429; retry in 60s
-[watch] mainnet block 228314703: HTTP 429; retry in 60s
-[watch] mainnet block 228314703: HTTP 429; retry in 60s
-[watch] mainnet at block 228,314,703 (head 228,315,763, lag 1060); scanned 7324, skipped 17327 blocks; 9 event(s); neardata 10626 req, 3273 rate-limited
-[watch] mainnet block 228314704: HTTP 429; retry in 4s
-[watch] mainnet block 228314705: HTTP 429; retry in 4s
-[watch] mainnet block 228314706: HTTP 429; retry in 4s
-[watch] mainnet block 228314707: HTTP 429; retry in 4s
-[watch] mainnet block 228314708: HTTP 429; retry in 4s
-[watch] mainnet block 228314709: HTTP 429; retry in 4s
-[watch] mainnet block 228314709: HTTP 429; retry in 8s
-[watch] mainnet block 228314710: HTTP 429; retry in 4s
-[watch] mainnet block 228314712: HTTP 429; retry in 4s
-[watch] mainnet block 228314712: HTTP 429; retry in 8s
-[watch] mainnet block 228314714: HTTP 429; retry in 4s
-[watch] mainnet block 228314714: HTTP 429; retry in 8s
-[watch] mainnet block 228314716: HTTP 429; retry in 4s
-[watch] mainnet block 228314716: HTTP 429; retry in 8s
-[watch] mainnet block 228314718: HTTP 429; retry in 4s
-[watch] mainnet block 228314718: HTTP 429; retry in 8s
-[watch] mainnet block 228314720: HTTP 429; retry in 4s
-[watch] mainnet block 228314720: HTTP 429; retry in 8s
-[watch] mainnet block 228314722: HTTP 429; retry in 4s
-[watch] mainnet block 228314722: HTTP 429; retry in 8s
-[watch] mainnet at block 228,314,722 (head 228,315,763, lag 1041); scanned 7343, skipped 17327 blocks; 9 event(s); neardata 10760 req, 3387 rate-limited
-[watch] mainnet block 228314724: HTTP 429; retry in 4s
-[watch] mainnet block 228314724: HTTP 429; retry in 8s
-[watch] mainnet block 228314726: HTTP 429; retry in 4s
-[watch] mainnet block 228314726: HTTP 429; retry in 8s
-[watch] mainnet block 228314728: HTTP 429; retry in 4s
-[watch] mainnet block 228314728: HTTP 429; retry in 8s
-[watch] mainnet block 228314730: HTTP 429; retry in 4s
-[watch] mainnet block 228314730: HTTP 429; retry in 8s
-[watch] mainnet block 228314732: HTTP 429; retry in 4s
-[watch] mainnet block 228314732: HTTP 429; retry in 8s
-[watch] mainnet block 228314734: HTTP 429; retry in 4s
-[watch] mainnet block 228314734: HTTP 429; retry in 8s
-[watch] mainnet block 228314736: HTTP 429; retry in 4s
-[watch] mainnet block 228314736: HTTP 429; retry in 8s
-[watch] mainnet block 228314738: HTTP 429; retry in 4s
-[watch] mainnet block 228314738: HTTP 429; retry in 8s
-[watch] mainnet stopped after 17442s; 9 event(s) reported
-stream watcher exited with code 0 after 17456s
+[watch] mainnet from block 228,319,296; watching (none); network-wide deploy feed on
+[watch] mainnet block 228319310: HTTP 429; retry in 4s
+[watch] mainnet block 228319310: HTTP 429; retry in 8s
+[watch] mainnet block 228319310: HTTP 429; retry in 16s
+[watch] mainnet block 228319310: HTTP 429; retry in 32s
+[watch] mainnet block 228319310: HTTP 429; retry in 60s
+[watch] mainnet block 228319310: HTTP 429; retry in 60s
+[watch] mainnet block 228319310: HTTP 429; retry in 60s
+[watch] mainnet block 228319310: HTTP 429; retry in 60s
+[watch] mainnet block 228319310: HTTP 429; retry in 60s
