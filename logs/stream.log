@@ -18,3 +18,5 @@
 [watch] mainnet at block 228,213,545 (head 228,214,192, lag 647); scanned 4176, skipped 8583 blocks; 1 event(s); neardata 6048 req, 1853 rate-limited
 [watch] mainnet at block 228,213,813 (head 228,214,192, lag 379); scanned 4444, skipped 8583 blocks; 1 event(s); neardata 6448 req, 1985 rate-limited
 [watch] block 228,214,036  buidl.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,214,100 (head 228,214,192, lag 92); scanned 4731, skipped 8583 blocks; 2 event(s); neardata 6860 req, 2110 rate-limited
+[watch] mainnet: 4826 blocks behind; skipping to head 228,219,019 (blocks 228214193–228219018 not scanned)
