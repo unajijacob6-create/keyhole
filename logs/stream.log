@@ -14,3 +14,7 @@
 [watch] mainnet at block 228,239,991 (head 228,240,860, lag 869); scanned 3006, skipped 6114 blocks; 1 event(s); neardata 4379 req, 1356 rate-limited
 [watch] mainnet at block 228,240,263 (head 228,240,860, lag 597); scanned 3278, skipped 6114 blocks; 1 event(s); neardata 4781 req, 1486 rate-limited
 [watch] mainnet at block 228,240,545 (head 228,240,860, lag 315); scanned 3560, skipped 6114 blocks; 1 event(s); neardata 5177 req, 1601 rate-limited
+[watch] mainnet at block 228,240,831 (head 228,240,860, lag 29); scanned 3846, skipped 6114 blocks; 1 event(s); neardata 5589 req, 1726 rate-limited
+[watch] mainnet: 4618 blocks behind; skipping to head 228,245,479 (blocks 228240861–228245478 not scanned)
+[watch] block 228,245,538  vgtg2.sputnik-dao.near  UseGlobalContract (contract-receipt)
+[watch] block 228,245,585  vgtg2.bulkpayment.near  UseGlobalContract (contract-receipt)
