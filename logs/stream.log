@@ -1,21 +1,3 @@
-[watch] mainnet block 228415775: HTTP 429; retry in 4s
-[watch] mainnet block 228415775: HTTP 429; retry in 8s
-[watch] mainnet block 228415776: HTTP 429; retry in 4s
-[watch] mainnet block 228415777: HTTP 429; retry in 4s
-[watch] mainnet at block 228,415,777 (head 228,415,832, lag 55); scanned 69, skipped 6892 blocks; 0 event(s); neardata 598 req, 517 rate-limited
-[watch] mainnet block 228415777: HTTP 429; retry in 8s
-[watch] mainnet block 228415777: HTTP 429; retry in 16s
-[watch] mainnet block 228415779: HTTP 429; retry in 4s
-[watch] mainnet block 228415782: HTTP 429; retry in 4s
-[watch] mainnet block 228415782: HTTP 429; retry in 8s
-[watch] mainnet block 228415782: HTTP 429; retry in 16s
-[watch] mainnet block 228415783: HTTP 429; retry in 4s
-[watch] mainnet block 228415784: HTTP 429; retry in 4s
-[watch] mainnet block 228415786: HTTP 429; retry in 4s
-[watch] mainnet block 228415789: HTTP 429; retry in 4s
-[watch] mainnet block 228415790: HTTP 429; retry in 4s
-[watch] mainnet block 228415790: HTTP 429; retry in 8s
-[watch] mainnet block 228415790: HTTP 429; retry in 16s
 [watch] mainnet block 228415791: HTTP 429; retry in 4s
 [watch] mainnet block 228415791: HTTP 429; retry in 8s
 [watch] mainnet block 228415797: HTTP 429; retry in 4s
@@ -78,3 +60,21 @@
 [watch] mainnet block 228418984: HTTP 429; retry in 4s
 [watch] mainnet block 228418984: HTTP 429; retry in 8s
 [watch] mainnet block 228418986: HTTP 429; retry in 4s
+[watch] mainnet block 228418986: HTTP 429; retry in 8s
+[watch] mainnet block 228418988: HTTP 429; retry in 4s
+[watch] mainnet block 228418988: HTTP 429; retry in 8s
+[watch] mainnet at block 228,418,989 (head 228,419,412, lag 423); scanned 192, skipped 9981 blocks; 0 event(s); neardata 1131 req, 922 rate-limited
+[watch] mainnet block 228418990: HTTP 429; retry in 4s
+[watch] mainnet block 228418990: HTTP 429; retry in 8s
+[watch] mainnet block 228418992: HTTP 429; retry in 4s
+[watch] mainnet block 228418992: HTTP 429; retry in 8s
+[watch] mainnet block 228418996: HTTP 429; retry in 4s
+[watch] mainnet block 228418996: HTTP 429; retry in 8s
+[watch] mainnet block 228418997: HTTP 429; retry in 4s
+[watch] mainnet block 228418998: HTTP 429; retry in 4s
+[watch] mainnet block 228418998: HTTP 429; retry in 8s
+[watch] mainnet block 228419000: HTTP 429; retry in 4s
+[watch] mainnet block 228419003: HTTP 429; retry in 4s
+[watch] mainnet block 228419004: HTTP 429; retry in 4s
+[watch] mainnet block 228419005: HTTP 429; retry in 4s
+[watch] mainnet block 228419007: HTTP 429; retry in 4s
