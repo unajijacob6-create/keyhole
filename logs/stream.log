@@ -1,17 +1,3 @@
-[watch] mainnet block 228468599: HTTP 429; retry in 4s
-[watch] mainnet block 228468599: HTTP 429; retry in 8s
-[watch] mainnet at block 228,468,599 (head 228,469,396, lag 797); scanned 474, skipped 0 blocks; 0 event(s); neardata 2648 req, 2165 rate-limited
-[watch] mainnet block 228468601: HTTP 429; retry in 4s
-[watch] mainnet block 228468601: HTTP 429; retry in 8s
-[watch] mainnet block 228468603: HTTP 429; retry in 4s
-[watch] mainnet block 228468603: HTTP 429; retry in 8s
-[watch] mainnet block 228468605: HTTP 429; retry in 4s
-[watch] mainnet block 228468605: HTTP 429; retry in 8s
-[watch] mainnet block 228468607: HTTP 429; retry in 4s
-[watch] mainnet block 228468607: HTTP 429; retry in 8s
-[watch] mainnet block 228468609: HTTP 429; retry in 4s
-[watch] mainnet block 228468609: HTTP 429; retry in 8s
-[watch] mainnet block 228468611: HTTP 429; retry in 4s
 [watch] mainnet block 228468611: HTTP 429; retry in 8s
 [watch] mainnet block 228468615: HTTP 429; retry in 4s
 [watch] mainnet block 228468616: HTTP 429; retry in 4s
@@ -78,3 +64,17 @@
 [watch] mainnet at block 228,468,642 (head 228,469,396, lag 754); scanned 517, skipped 0 blocks; 0 event(s); neardata 3030 req, 2505 rate-limited
 [watch] mainnet block 228468643: HTTP 429; retry in 4s
 [watch] mainnet block 228468643: HTTP 429; retry in 8s
+[watch] mainnet block 228468643: HTTP 429; retry in 16s
+[watch] mainnet block 228468643: HTTP 429; retry in 32s
+[watch] mainnet block 228468643: HTTP 429; retry in 60s
+[watch] mainnet block 228468644: HTTP 429; retry in 4s
+[watch] mainnet block 228468644: HTTP 429; retry in 8s
+[watch] mainnet block 228468644: HTTP 429; retry in 16s
+[watch] mainnet block 228468644: HTTP 429; retry in 32s
+[watch] mainnet block 228468644: HTTP 429; retry in 60s
+[watch] mainnet block 228468644: HTTP 429; retry in 60s
+[watch] mainnet block 228468645: HTTP 429; retry in 4s
+[watch] mainnet at block 228,468,645 (head 228,469,396, lag 751); scanned 520, skipped 0 blocks; 0 event(s); neardata 3078 req, 2550 rate-limited
+[watch] mainnet block 228468645: HTTP 429; retry in 8s
+[watch] mainnet stopped after 17422s; 0 event(s) reported
+stream watcher exited with code 0 after 17454s
