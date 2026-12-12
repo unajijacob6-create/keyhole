@@ -1,25 +1,3 @@
-[watch] mainnet block 228681017: HTTP 429; retry in 8s
-[watch] mainnet block 228681021: HTTP 429; retry in 4s
-[watch] mainnet block 228681022: HTTP 429; retry in 4s
-[watch] mainnet block 228681023: HTTP 429; retry in 4s
-[watch] mainnet block 228681024: HTTP 429; retry in 4s
-[watch] mainnet block 228681025: HTTP 429; retry in 4s
-[watch] mainnet block 228681025: HTTP 429; retry in 8s
-[watch] mainnet at block 228,681,025 (head 228,682,736, lag 1711); scanned 226, skipped 0 blocks; 2 event(s); neardata 1475 req, 1240 rate-limited
-[watch] mainnet block 228681026: HTTP 429; retry in 4s
-[watch] mainnet block 228681030: HTTP 429; retry in 4s
-[watch] mainnet block 228681030: HTTP 429; retry in 8s
-[watch] mainnet block 228681031: HTTP 429; retry in 4s
-[watch] mainnet block 228681031: HTTP 429; retry in 8s
-[watch] mainnet block 228681036: HTTP 429; retry in 4s
-[watch] mainnet block 228681037: HTTP 429; retry in 4s
-[watch] mainnet block 228681038: HTTP 429; retry in 4s
-[watch] mainnet block 228681038: HTTP 429; retry in 8s
-[watch] block 228,681,038  candy.nearlytrade.near  UseGlobalContract (contract-receipt)
-[watch] mainnet block 228681039: HTTP 429; retry in 4s
-[watch] mainnet block 228681039: HTTP 429; retry in 8s
-[watch] mainnet block 228681042: HTTP 429; retry in 4s
-[watch] mainnet block 228681044: HTTP 429; retry in 4s
 [watch] mainnet block 228681044: HTTP 429; retry in 8s
 [watch] mainnet block 228681046: HTTP 429; retry in 4s
 [watch] mainnet block 228681046: HTTP 429; retry in 8s
@@ -78,3 +56,25 @@
 [watch] mainnet block 228681103: HTTP 429; retry in 4s
 [watch] mainnet block 228681103: HTTP 429; retry in 8s
 [watch] mainnet block 228681105: HTTP 429; retry in 4s
+[watch] mainnet block 228681105: HTTP 429; retry in 8s
+[watch] mainnet block 228681107: HTTP 429; retry in 4s
+[watch] mainnet block 228681107: HTTP 429; retry in 8s
+[watch] mainnet block 228681109: HTTP 429; retry in 4s
+[watch] mainnet block 228681109: HTTP 429; retry in 8s
+[watch] mainnet block 228681111: HTTP 429; retry in 4s
+[watch] mainnet block 228681111: HTTP 429; retry in 8s
+[watch] mainnet block 228681113: HTTP 429; retry in 4s
+[watch] mainnet block 228681113: HTTP 429; retry in 8s
+[watch] block 228,681,113  sushi.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet at block 228,681,114 (head 228,682,736, lag 1622); scanned 315, skipped 0 blocks; 4 event(s); neardata 2010 req, 1686 rate-limited
+[watch] mainnet block 228681115: HTTP 429; retry in 4s
+[watch] mainnet block 228681115: HTTP 429; retry in 8s
+[watch] mainnet block 228681117: HTTP 429; retry in 4s
+[watch] mainnet block 228681117: HTTP 429; retry in 8s
+[watch] mainnet block 228681119: HTTP 429; retry in 4s
+[watch] mainnet block 228681119: HTTP 429; retry in 8s
+[watch] mainnet block 228681121: HTTP 429; retry in 4s
+[watch] mainnet block 228681121: HTTP 429; retry in 8s
+[watch] mainnet block 228681123: HTTP 429; retry in 4s
+[watch] mainnet block 228681123: HTTP 429; retry in 8s
+[watch] mainnet block 228681125: HTTP 429; retry in 4s
