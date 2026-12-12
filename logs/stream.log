@@ -1,25 +1,3 @@
-[watch] mainnet block 228680855: HTTP 429; retry in 8s
-[watch] mainnet block 228680861: HTTP 429; retry in 4s
-[watch] mainnet at block 228,680,861 (head 228,682,736, lag 1875); scanned 62, skipped 0 blocks; 0 event(s); neardata 419 req, 349 rate-limited
-[watch] mainnet block 228680862: HTTP 429; retry in 4s
-[watch] mainnet block 228680862: HTTP 429; retry in 8s
-[watch] mainnet block 228680863: HTTP 429; retry in 4s
-[watch] mainnet block 228680863: HTTP 429; retry in 8s
-[watch] mainnet block 228680863: HTTP 429; retry in 16s
-[watch] mainnet block 228680869: HTTP 429; retry in 4s
-[watch] mainnet block 228680869: HTTP 429; retry in 8s
-[watch] mainnet block 228680870: HTTP 429; retry in 4s
-[watch] mainnet block 228680871: HTTP 429; retry in 4s
-[watch] mainnet block 228680871: HTTP 429; retry in 8s
-[watch] mainnet block 228680874: HTTP 429; retry in 4s
-[watch] mainnet block 228680874: HTTP 429; retry in 8s
-[watch] mainnet block 228680875: HTTP 429; retry in 4s
-[watch] block 228,680,875  egg.nearlytrade.near  UseGlobalContract (contract-receipt)
-[watch] mainnet block 228680876: HTTP 429; retry in 4s
-[watch] mainnet block 228680876: HTTP 429; retry in 8s
-[watch] mainnet block 228680879: HTTP 429; retry in 4s
-[watch] mainnet block 228680880: HTTP 429; retry in 4s
-[watch] mainnet block 228680881: HTTP 429; retry in 4s
 [watch] mainnet at block 228,680,882 (head 228,682,736, lag 1854); scanned 83, skipped 0 blocks; 1 event(s); neardata 529 req, 437 rate-limited
 [watch] mainnet block 228680883: HTTP 429; retry in 4s
 [watch] mainnet block 228680883: HTTP 429; retry in 8s
@@ -78,3 +56,25 @@
 [watch] mainnet block 228680936: HTTP 429; retry in 8s
 [watch] mainnet block 228680938: HTTP 429; retry in 4s
 [watch] mainnet block 228680938: HTTP 429; retry in 8s
+[watch] mainnet block 228680940: HTTP 429; retry in 4s
+[watch] mainnet block 228680940: HTTP 429; retry in 8s
+[watch] mainnet block 228680942: HTTP 429; retry in 4s
+[watch] mainnet block 228680942: HTTP 429; retry in 8s
+[watch] mainnet at block 228,680,943 (head 228,682,736, lag 1793); scanned 144, skipped 0 blocks; 1 event(s); neardata 938 req, 785 rate-limited
+[watch] mainnet block 228680944: HTTP 429; retry in 4s
+[watch] mainnet block 228680944: HTTP 429; retry in 8s
+[watch] mainnet block 228680946: HTTP 429; retry in 4s
+[watch] mainnet block 228680946: HTTP 429; retry in 8s
+[watch] mainnet block 228680948: HTTP 429; retry in 4s
+[watch] mainnet block 228680948: HTTP 429; retry in 8s
+[watch] mainnet block 228680950: HTTP 429; retry in 4s
+[watch] mainnet block 228680950: HTTP 429; retry in 8s
+[watch] mainnet block 228680952: HTTP 429; retry in 4s
+[watch] mainnet block 228680952: HTTP 429; retry in 8s
+[watch] mainnet block 228680954: HTTP 429; retry in 4s
+[watch] mainnet block 228680954: HTTP 429; retry in 8s
+[watch] block 228,680,954  cheese.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet block 228680956: HTTP 429; retry in 4s
+[watch] mainnet block 228680956: HTTP 429; retry in 8s
+[watch] mainnet block 228680958: HTTP 429; retry in 4s
+[watch] mainnet block 228680958: HTTP 429; retry in 8s
