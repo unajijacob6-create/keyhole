@@ -1,14 +1,3 @@
-[watch] mainnet from block 228,680,799; watching (none); network-wide deploy feed on
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
 [watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
 [watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
 [watch] mainnet: head refresh failed (HTTP 429); keeping 228680814
@@ -69,3 +58,23 @@
 [watch] mainnet block 228680854: HTTP 429; retry in 8s
 [watch] mainnet block 228680855: HTTP 429; retry in 4s
 [watch] mainnet block 228680855: HTTP 429; retry in 8s
+[watch] mainnet block 228680861: HTTP 429; retry in 4s
+[watch] mainnet at block 228,680,861 (head 228,682,736, lag 1875); scanned 62, skipped 0 blocks; 0 event(s); neardata 419 req, 349 rate-limited
+[watch] mainnet block 228680862: HTTP 429; retry in 4s
+[watch] mainnet block 228680862: HTTP 429; retry in 8s
+[watch] mainnet block 228680863: HTTP 429; retry in 4s
+[watch] mainnet block 228680863: HTTP 429; retry in 8s
+[watch] mainnet block 228680863: HTTP 429; retry in 16s
+[watch] mainnet block 228680869: HTTP 429; retry in 4s
+[watch] mainnet block 228680869: HTTP 429; retry in 8s
+[watch] mainnet block 228680870: HTTP 429; retry in 4s
+[watch] mainnet block 228680871: HTTP 429; retry in 4s
+[watch] mainnet block 228680871: HTTP 429; retry in 8s
+[watch] mainnet block 228680874: HTTP 429; retry in 4s
+[watch] mainnet block 228680874: HTTP 429; retry in 8s
+[watch] mainnet block 228680875: HTTP 429; retry in 4s
+[watch] block 228,680,875  egg.nearlytrade.near  UseGlobalContract (contract-receipt)
+[watch] mainnet block 228680876: HTTP 429; retry in 4s
+[watch] mainnet block 228680876: HTTP 429; retry in 8s
+[watch] mainnet block 228680879: HTTP 429; retry in 4s
+[watch] mainnet block 228680880: HTTP 429; retry in 4s
