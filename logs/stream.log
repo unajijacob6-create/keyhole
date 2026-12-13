@@ -8,3 +8,15 @@
 [watch] mainnet block 228801135: HTTP 429; retry in 60s
 [watch] mainnet block 228801135: HTTP 429; retry in 60s
 [watch] mainnet block 228801135: HTTP 429; retry in 60s
+[watch] mainnet at block 228,801,135 (head 228,801,136, lag 1); scanned 14, skipped 0 blocks; 0 event(s); neardata 62 req, 40 rate-limited
+[watch] mainnet block 228801135: HTTP 429; retry in 60s
+[watch] mainnet block 228801135: HTTP 429; retry in 60s
+[watch] mainnet block 228801136: HTTP 429; retry in 4s
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228801136
