@@ -1,80 +1,15 @@
-[watch] mainnet at block 228,844,876 (head 228,844,875, lag -1); scanned 16, skipped 13345 blocks; 0 event(s); neardata 1465 req, 1441 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet at block 228,844,876 (head 228,844,875, lag -1); scanned 16, skipped 13345 blocks; 0 event(s); neardata 1525 req, 1501 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet at block 228,844,876 (head 228,844,875, lag -1); scanned 16, skipped 13345 blocks; 0 event(s); neardata 1585 req, 1561 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet at block 228,844,876 (head 228,844,875, lag -1); scanned 16, skipped 13345 blocks; 0 event(s); neardata 1645 req, 1621 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet at block 228,844,876 (head 228,844,875, lag -1); scanned 16, skipped 13345 blocks; 0 event(s); neardata 1705 req, 1681 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet: head refresh failed (HTTP 429); keeping 228844875
-[watch] mainnet stopped after 17414s; 0 event(s) reported
-stream watcher exited with code 0 after 17443s
+[watch] mainnet from block 228,861,530; watching (none); network-wide deploy feed on
+[watch] mainnet block 228861544: HTTP 429; retry in 4s
+[watch] mainnet block 228861544: HTTP 429; retry in 8s
+[watch] mainnet block 228861544: HTTP 429; retry in 16s
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
+[watch] mainnet: head refresh failed (HTTP 429); keeping 228861544
