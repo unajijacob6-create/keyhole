@@ -1,22 +1,3 @@
-[watch] mainnet block 229007246: HTTP 429; retry in 8s
-[watch] mainnet block 229007248: HTTP 429; retry in 4s
-[watch] mainnet block 229007248: HTTP 429; retry in 8s
-[watch] mainnet block 229007250: HTTP 429; retry in 4s
-[watch] mainnet block 229007251: HTTP 429; retry in 4s
-[watch] mainnet block 229007252: HTTP 429; retry in 4s
-[watch] mainnet block 229007283: HTTP 429; retry in 4s
-[watch] mainnet block 229007284: HTTP 429; retry in 4s
-[watch] mainnet block 229007285: HTTP 429; retry in 4s
-[watch] mainnet block 229007316: HTTP 429; retry in 4s
-[watch] mainnet at block 229,007,316 (head 229,007,448, lag 132); scanned 168, skipped 0 blocks; 0 event(s); neardata 396 req, 220 rate-limited
-[watch] mainnet block 229007317: HTTP 429; retry in 4s
-[watch] mainnet block 229007317: HTTP 429; retry in 8s
-[watch] mainnet block 229007318: HTTP 429; retry in 4s
-[watch] mainnet block 229007318: HTTP 429; retry in 8s
-[watch] mainnet block 229007322: HTTP 429; retry in 4s
-[watch] mainnet block 229007323: HTTP 429; retry in 4s
-[watch] mainnet block 229007324: HTTP 429; retry in 4s
-[watch] mainnet block 229007325: HTTP 429; retry in 4s
 [watch] mainnet block 229007341: HTTP 429; retry in 4s
 [watch] mainnet block 229007345: HTTP 429; retry in 4s
 [watch] mainnet block 229007346: HTTP 429; retry in 4s
@@ -78,3 +59,22 @@
 [watch] mainnet block 229011959: HTTP 429; retry in 4s
 [watch] mainnet block 229011960: HTTP 429; retry in 4s
 [watch] mainnet block 229011961: HTTP 429; retry in 4s
+[watch] mainnet block 229011962: HTTP 429; retry in 4s
+[watch] mainnet at block 229,011,963 (head 229,012,041, lag 78); scanned 398, skipped 4417 blocks; 0 event(s); neardata 1064 req, 655 rate-limited
+[watch] mainnet block 229011964: HTTP 429; retry in 4s
+[watch] mainnet block 229011964: HTTP 429; retry in 8s
+[watch] mainnet block 229011966: HTTP 429; retry in 4s
+[watch] mainnet block 229011979: HTTP 429; retry in 4s
+[watch] mainnet block 229011980: HTTP 429; retry in 4s
+[watch] block 229,011,981  ac2f7f3f05feb9c99272b7f44e35e9b8f1c6e0cef0fba59f9e878bf86d19cf26  DeployContract (transaction)  new code HZ9PKR…
+[watch] mainnet block 229011984: HTTP 429; retry in 4s
+[watch] mainnet block 229011985: HTTP 429; retry in 4s
+[watch] mainnet block 229011993: HTTP 429; retry in 4s
+[watch] mainnet block 229011995: HTTP 429; retry in 4s
+[watch] mainnet block 229011999: HTTP 429; retry in 4s
+[watch] mainnet block 229012000: HTTP 429; retry in 4s
+[watch] block 229,012,000  53e9dbb5389c.user0.tmplr.near  UseGlobalContract (contract-receipt)
+[watch] mainnet block 229012002: HTTP 429; retry in 4s
+[watch] mainnet block 229012036: HTTP 429; retry in 4s
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229012041
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229012041
