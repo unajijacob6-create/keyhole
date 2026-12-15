@@ -1,1 +1,2 @@
 [poll] testnet: watching 2 account(s) every 60s
+[poll] vault.keyhole.testnet: RPC HTTP 429; will retry
