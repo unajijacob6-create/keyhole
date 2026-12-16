@@ -1,5 +1,3 @@
-[watch] mainnet block 229189738: HTTP 429; retry in 4s
-[watch] mainnet block 229189738: HTTP 429; retry in 8s
 [watch] mainnet block 229189740: HTTP 429; retry in 4s
 [watch] mainnet block 229189740: HTTP 429; retry in 8s
 [watch] mainnet at block 229,189,740 (head 229,191,453, lag 1713); scanned 455, skipped 0 blocks; 0 event(s); neardata 3023 req, 2559 rate-limited
@@ -78,3 +76,5 @@
 [watch] mainnet at block 229,189,765 (head 229,191,453, lag 1688); scanned 480, skipped 0 blocks; 0 event(s); neardata 3344 req, 2856 rate-limited
 [watch] mainnet block 229189765: HTTP 429; retry in 32s
 [watch] mainnet block 229189765: HTTP 429; retry in 60s
+[watch] mainnet stopped after 17481s; 0 event(s) reported
+stream watcher exited with code 0 after 18058s
