@@ -1,21 +1,5 @@
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet at block 229,461,777 (head 229,461,776, lag -1); scanned 17, skipped 0 blocks; 0 event(s); neardata 64 req, 40 rate-limited
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
-[watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
 [watch] mainnet at block 229,461,777 (head 229,461,776, lag -1); scanned 17, skipped 0 blocks; 0 event(s); neardata 124 req, 100 rate-limited
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229461776
@@ -78,3 +62,19 @@
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
 [watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet at block 229,465,153 (head 229,465,152, lag -1); scanned 18, skipped 3375 blocks; 0 event(s); neardata 368 req, 342 rate-limited
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229465152
+[watch] mainnet: 3308 blocks behind; skipping to head 229,468,461 (blocks 229465153–229468460 not scanned)
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
+[watch] mainnet: head refresh failed (HTTP 429); keeping 229468461
