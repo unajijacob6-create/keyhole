@@ -1,1 +1,2 @@
 [poll] mainnet: watching 24 account(s) every 120s
+[poll] linear-protocol.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229559163}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
