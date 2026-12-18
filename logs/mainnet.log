@@ -1,6 +1,1 @@
 [poll] mainnet: watching 24 account(s) every 120s
-[poll] x.paras.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229625386}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
-[poll] token.sweat: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229636667}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
-[poll] aurora: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229644385}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
-[poll] mainnet: stopped; 0 change(s) reported
-mainnet watcher exited with code 0 after 18044s
