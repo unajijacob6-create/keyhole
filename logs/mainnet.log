@@ -1,2 +1,3 @@
 [poll] mainnet: watching 24 account(s) every 120s
 [poll] 17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229742216}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
+[poll] priceoracle.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229752081}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
