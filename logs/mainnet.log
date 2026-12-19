@@ -1,3 +1,4 @@
 [poll] mainnet: watching 24 account(s) every 120s
 [poll] factory.bridge.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229760849}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
 [poll] v2-nearx.stader-labs.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229761541}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
+[poll] social.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229773469}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
