@@ -1,3 +1,5 @@
 [poll] mainnet: watching 24 account(s) every 120s
 [poll] intents.near: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229670732}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
 [poll] game.hot.tg: {"name":"HANDLER_ERROR","cause":{"info":{"block_reference":{"block_id":229675243}},"name":"UNKNOWN_BLOCK"},"code":-32000,"message":"Server e; will retry
+[poll] mainnet: stopped; 0 change(s) reported
+mainnet watcher exited with code 0 after 17443s
